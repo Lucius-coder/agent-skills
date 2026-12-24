@@ -128,9 +128,39 @@ Works with **any AI agent** (Antigravity, OpenCode, Claude Code, Codex): use MCP
 
 ---
 
+## Bundled Fonts (`assets/fonts/`)
+
+All **10 unique `AllRoundGothic` font weights/obliques** are bundled directly inside [`assets/fonts/`](./assets/fonts/) so any machine or agent can render identical typography without hunting for fonts:
+- `AllRoundGothic-Bold.ttf`, `AllRoundGothic-BoldOblique.ttf`
+- `AllRoundGothic-Demi.ttf`, `AllRoundGothic-DemiOblique.ttf`
+- `AllRoundGothic-Medium.ttf`, `AllRoundGothic-MediumOblique.ttf`
+- `AllRoundGothic-Book.ttf`, `AllRoundGothic-BookOblique.ttf`
+- `AllRoundGothic-XLig.ttf`, `AllRoundGothic-XLigOblique.ttf`
+
+---
+
+## EffectCraft Frame-by-Frame Animation Library (`assets/animations/`)
+
+Reusable **`.psd` → EffectCraft `.ecproj`** animations reverse-engineered **frame by frame** (`1920×1080 @ 24 fps`, strict pure Black & White, `AllRoundGothic` exclusively) following the free local open-source **`kelano86/reverse-video`** methodology (NOT HeyGen):
+
+- **Source Video Folder:** [`assets/animations/Copying other’s art to learn their secrets ｜ Mogoon (モ誰) Artist Study [FgqpVKzuiXM]/`](./assets/animations/Copying%20other%E2%80%99s%20art%20to%20learn%20their%20secrets%20%EF%BD%9C%20Mogoon%20%28%E3%83%A2%E8%AA%B0%29%20Artist%20Study%20%5BFgqpVKzuiXM%5D/CATALOG.md)
+- **Zero Baked Images (Placeholder-Only Contract):** Every image/video slot is a clean swappable shape layer named `PLACEHOLDER_01`, `PLACEHOLDER_02`, … (with separate `_GuideA`, `_GuideB`, `_Label` helper layers). To customize any animation inside EffectCraft, **replace only the placeholder shape/box** with your own footage/image and hide/delete the guide layers.
+- **Organization Rule:** Each animation lives inside its own numbered subfolder (`animation_01_<slug>/`, `animation_02_<slug>/`, …) containing:
+  - `animation_XX.psd` — editable multi-layer design source
+  - `animation_XX.ecproj` — EffectCraft project with imported PSD layers & 24 fps keyframes
+  - `animate_XX.jsx` — reproducible ExtendScript keyframe builder
+  - `preview_XX.png` — rendered QA midpoint frame
+  - `meta.json` — source scenes, timing, easing curve, and exact placeholder coordinates
+- **Generator Script:** [scripts/build_mogoon_effectcraft_animations.py](./scripts/build_mogoon_effectcraft_animations.py)
+
+---
+
 ## References & Helpers
 - **Exact tppo B&W Templates**: [references/design-system.md](./references/design-system.md)
 - **FilmCraft + PhotoCraft CLI/MCP Reference**: [references/filmcraft-photocraft-cli.md](./references/filmcraft-photocraft-cli.md)
+- **EffectCraft Animation Catalog (Mogoon Study)**: [CATALOG.md](./assets/animations/Copying%20other%E2%80%99s%20art%20to%20learn%20their%20secrets%20%EF%BD%9C%20Mogoon%20%28%E3%83%A2%E8%AA%B0%29%20Artist%20Study%20%5BFgqpVKzuiXM%5D/CATALOG.md)
+- **Bundled `AllRoundGothic` Fonts**: [assets/fonts/](./assets/fonts/)
 - **Exact B&W PSD Builder**: [scripts/build_tppo_psd.py](./scripts/build_tppo_psd.py)
+- **EffectCraft Animation Builder**: [scripts/build_mogoon_effectcraft_animations.py](./scripts/build_mogoon_effectcraft_animations.py)
 - **Audio Silence/Cut Detector**: [scripts/detect_cuts.py](./scripts/detect_cuts.py)
 - **Live Progress Monitor**: [scripts/progress.sh](./scripts/progress.sh) & [scripts/set_progress.py](./scripts/set_progress.py)

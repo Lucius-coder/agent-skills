@@ -1,0 +1,44 @@
+{
+  "id": 6,
+  "slug": "without-with-compare",
+  "folder": "animation_06_without-with-compare",
+  "source_video": "Copying other\u2019s art to learn their secrets \uff5c Mogoon (\u30e2\u8ab0) Artist Study [FgqpVKzuiXM].webm",
+  "source_scenes": [
+    "S034",
+    "S035"
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_seconds": 2.8,
+  "duration_frames": 67,
+  "easing": "Opposing horizontal slides (left 0..12f, right 6..18f)",
+  "font": "AllRoundGothic",
+  "monochrome_only": true,
+  "placeholders": [
+    {
+      "name": "PLACEHOLDER_01",
+      "x": 120,
+      "y": 220,
+      "w": 780,
+      "h": 720,
+      "aspect": 1.083
+    },
+    {
+      "name": "PLACEHOLDER_02",
+      "x": 1020,
+      "y": 220,
+      "w": 780,
+      "h": 720,
+      "aspect": 1.083
+    }
+  ],
+  "files": {
+    "psd": "animation_06.psd",
+    "ecproj": "animation_06.ecproj",
+    "jsx": "animate_06.jsx",
+    "preview": "preview_06.png"
+  }
+}

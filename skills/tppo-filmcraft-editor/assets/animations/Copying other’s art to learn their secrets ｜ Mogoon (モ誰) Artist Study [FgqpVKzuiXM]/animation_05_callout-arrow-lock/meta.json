@@ -1,0 +1,36 @@
+{
+  "id": 5,
+  "slug": "callout-arrow-lock",
+  "folder": "animation_05_callout-arrow-lock",
+  "source_video": "Copying other\u2019s art to learn their secrets \uff5c Mogoon (\u30e2\u8ab0) Artist Study [FgqpVKzuiXM].webm",
+  "source_scenes": [
+    "S033",
+    "S101"
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_seconds": 2.5,
+  "duration_frames": 60,
+  "easing": "Arrow reveal (6f..12f) + callout pill slide-left (8f..16f)",
+  "font": "AllRoundGothic",
+  "monochrome_only": true,
+  "placeholders": [
+    {
+      "name": "PLACEHOLDER_01",
+      "x": 120,
+      "y": 120,
+      "w": 1260,
+      "h": 840,
+      "aspect": 1.5
+    }
+  ],
+  "files": {
+    "psd": "animation_05.psd",
+    "ecproj": "animation_05.ecproj",
+    "jsx": "animate_05.jsx",
+    "preview": "preview_05.png"
+  }
+}

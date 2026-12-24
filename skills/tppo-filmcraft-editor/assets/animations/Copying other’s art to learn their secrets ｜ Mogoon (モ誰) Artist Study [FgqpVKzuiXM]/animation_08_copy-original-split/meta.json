@@ -1,0 +1,44 @@
+{
+  "id": 8,
+  "slug": "copy-original-split",
+  "folder": "animation_08_copy-original-split",
+  "source_video": "Copying other\u2019s art to learn their secrets \uff5c Mogoon (\u30e2\u8ab0) Artist Study [FgqpVKzuiXM].webm",
+  "source_scenes": [
+    "S107",
+    "S160"
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_seconds": 2.8,
+  "duration_frames": 67,
+  "easing": "Opposite vertical slide-ins (COPY down 0..14f, ORIGINAL up 4..18f) + \u00b190\u00b0 side labels",
+  "font": "AllRoundGothic",
+  "monochrome_only": true,
+  "placeholders": [
+    {
+      "name": "PLACEHOLDER_01",
+      "x": 240,
+      "y": 80,
+      "w": 680,
+      "h": 920,
+      "aspect": 0.739
+    },
+    {
+      "name": "PLACEHOLDER_02",
+      "x": 1000,
+      "y": 80,
+      "w": 680,
+      "h": 920,
+      "aspect": 0.739
+    }
+  ],
+  "files": {
+    "psd": "animation_08.psd",
+    "ecproj": "animation_08.ecproj",
+    "jsx": "animate_08.jsx",
+    "preview": "preview_08.png"
+  }
+}

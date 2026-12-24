@@ -1,0 +1,45 @@
+{
+  "id": 12,
+  "slug": "diagonal-split-wipe",
+  "folder": "animation_12_diagonal-split-wipe",
+  "source_video": "Copying other\u2019s art to learn their secrets \uff5c Mogoon (\u30e2\u8ab0) Artist Study [FgqpVKzuiXM].webm",
+  "source_scenes": [
+    "S078",
+    "S112",
+    "S128"
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_seconds": 1.5,
+  "duration_frames": 36,
+  "easing": "Corner-to-corner diagonal slide wipe (14f @ 24fps, zero blur)",
+  "font": "AllRoundGothic",
+  "monochrome_only": true,
+  "placeholders": [
+    {
+      "name": "PLACEHOLDER_01",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "aspect": 1.778
+    },
+    {
+      "name": "PLACEHOLDER_02",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "aspect": 1.778
+    }
+  ],
+  "files": {
+    "psd": "animation_12.psd",
+    "ecproj": "animation_12.ecproj",
+    "jsx": "animate_12.jsx",
+    "preview": "preview_12.png"
+  }
+}

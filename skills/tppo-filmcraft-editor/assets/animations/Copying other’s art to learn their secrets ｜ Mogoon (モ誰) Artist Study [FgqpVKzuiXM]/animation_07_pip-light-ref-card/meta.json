@@ -1,0 +1,56 @@
+{
+  "id": 7,
+  "slug": "pip-light-ref-card",
+  "folder": "animation_07_pip-light-ref-card",
+  "source_video": "Copying other\u2019s art to learn their secrets \uff5c Mogoon (\u30e2\u8ab0) Artist Study [FgqpVKzuiXM].webm",
+  "source_scenes": [
+    "S090",
+    "S091",
+    "S092",
+    "S124",
+    "S125",
+    "S126"
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_seconds": 3.0,
+  "duration_frames": 72,
+  "easing": "Staggered main + 2 stacked ref cards sliding from right + bottom pill rise",
+  "font": "AllRoundGothic",
+  "monochrome_only": true,
+  "placeholders": [
+    {
+      "name": "PLACEHOLDER_01",
+      "x": 80,
+      "y": 90,
+      "w": 1180,
+      "h": 900,
+      "aspect": 1.311
+    },
+    {
+      "name": "PLACEHOLDER_02",
+      "x": 1310,
+      "y": 90,
+      "w": 530,
+      "h": 390,
+      "aspect": 1.359
+    },
+    {
+      "name": "PLACEHOLDER_03",
+      "x": 1310,
+      "y": 510,
+      "w": 530,
+      "h": 390,
+      "aspect": 1.359
+    }
+  ],
+  "files": {
+    "psd": "animation_07.psd",
+    "ecproj": "animation_07.ecproj",
+    "jsx": "animate_07.jsx",
+    "preview": "preview_07.png"
+  }
+}

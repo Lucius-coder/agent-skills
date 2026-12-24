@@ -1,0 +1,26 @@
+{
+  "id": 3,
+  "slug": "workflow-loop-diagram",
+  "folder": "animation_03_workflow-loop-diagram",
+  "source_video": "Copying other\u2019s art to learn their secrets \uff5c Mogoon (\u30e2\u8ab0) Artist Study [FgqpVKzuiXM].webm",
+  "source_scenes": [
+    "S011"
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_seconds": 3.5,
+  "duration_frames": 84,
+  "easing": "Loop fade-in (10f) + 7 staggered node pops (5f interval, 60%->107%->100%)",
+  "font": "AllRoundGothic",
+  "monochrome_only": true,
+  "placeholders": [],
+  "files": {
+    "psd": "animation_03.psd",
+    "ecproj": "animation_03.ecproj",
+    "jsx": "animate_03.jsx",
+    "preview": "preview_03.png"
+  }
+}
