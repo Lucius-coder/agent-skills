@@ -2,20 +2,16 @@
 name: tppo-bw-thumbnail
 description: >-
   Create editorial, graphic-design-style YouTube thumbnails in STRICT PURE BLACK & WHITE
-  (zero color/hue/chroma — R == G == B only) modeled exclusively on the images/ directories
-  of 3 @tppo reference folders (Mika Pikazo, pov tutorial, and Why ZZZ) as multi-layer
-  editable .psd files via photocraft-cli (plus 1280x720 .png previews), using AllRoundGothic
-  typography exclusively and monochrome icons from simpleicons.org. Compatible with
-  Antigravity, OpenCode, Claude Code, Codex, and any CLI or MCP AI agent.
+  (zero color/hue/chroma — R == G == B only) modeled on ALL 35 /images folders (19,992
+  scenes) in /home/lucius-coder/Videos/tppo/ as multi-layer editable .psd files via
+  photocraft-cli (plus 1280x720 .png previews). Includes ALL 27 official @tppo picture
+  frame PNGs (+ Picture Frames.ai) in assets/picture-frames/ and strictly requires using
+  ONLY those frames. Uses AllRoundGothic typography and monochrome simpleicons.org icons.
 ---
 
-# tppo-Style Black & White Graphic-Design Thumbnail Builder (Editable `.psd` Pipeline)
+# `@tppo`-Style Black & White Graphic-Design Thumbnail Builder (All 35 Folders + Official Picture Frames)
 
-Reproduce the **exact graphic-design visual grammar** extracted exclusively from the `images/` directories of these **3 `@tppo` reference folders** (566 analyzed scenes total) — translated strictly into **pure Black & White monochrome** so the user keeps complete control over accent color tweaks inside PhotoCraft or Photoshop:
-
-1. **Mika Pikazo** — `/home/lucius-coder/Videos/tppo/Learn How To Make Your Art POP By Copying Mika Pikazo [AM69kS7y6Jc]/images/` (250 scenes)
-2. **POV Tutorial** — `/home/lucius-coder/Videos/tppo/pov： you found a tutorial you didn’t know you needed ✨ [-Nj1QF0NE7Y]/images/` (137 scenes)
-3. **Why ZZZ** — `/home/lucius-coder/Videos/tppo/Why ZZZ's Art Looks So Good… And How to Draw Like Them! [y08Wek1FgOU]/images/` (179 scenes)
+Reproduce the **complete graphic-design visual grammar** extracted from **ALL 35 `/images` folders** (19,992 scenes) inside `/home/lucius-coder/Videos/tppo/` — translated strictly into **pure Black & White monochrome** so the user keeps complete control over accent color tweaks inside PhotoCraft or Photoshop.
 
 Works with **any AI agent** (Antigravity, OpenCode, Claude Code, Codex) using `photocraft-cli` + `rsvg-convert` + `ffmpeg`.
 
@@ -27,32 +23,30 @@ Works with **any AI agent** (Antigravity, OpenCode, Claude Code, Codex) using `p
    - **NO red, NO yellow, NO orange, NO pink, NO blue, NO green, NO hue or chroma of any kind.**
    - Every layer color is validated by `check_monochrome()`:
      - Primary hero shapes, text, frames, close marks, badges, and icons: **pure `#000000` and `#FFFFFF`**.
-     - Optional neutral achromatic grays (`#111111`–`#3A3A3A`, `#7A7A7A`, `#BDBDBD`, `#DCDCDC`) **only** for recessed borders, ghosted backdrops, muted secondary UI, or progress tracks.
+     - Optional neutral achromatic grays (`#141414`, `#1F1F1F`, `#333333`, `#7A7A7A`, `#BDBDBD`, `#DCDCDC`) **only** for recessed borders, ghosted backdrops, muted secondary UI, or progress tracks.
    - **ALL embedded screenshots/images are desaturated** via FFmpeg (`format=gray`) so zero colored pixels survive anywhere.
    - Rendered `.png` outputs are verified pixel-by-pixel: `max(R, G, B) - min(R, G, B) <= 1`.
-2. **Mimic ONLY the 3 Approved Reference Folders (12 Exact Templates)**
-   - Do **not** pull layouts from outside the 3 target folders. Choose from the **12 folder-faithful templates** documented in [references/folder-styles.md](./references/folder-styles.md):
-     - **Mika Pikazo (`[AM69kS7y6Jc]/images/`):**
-       - `mika-chapter` — solid poster canvas, tiny corner indices, massive tight stacked ALL-CAPS title + tucked outlined pill or icon badge
-       - `mika-quad-pill` — 2×2 full-bleed monochrome split grid separated by `4px` seams + centered solid capsule pill
-       - `mika-window-compare` — clean OS windows (`28px` title bar + thin `×` + optional scrub bar) in `vs` (overlapping dual `VS`) or `pip` (main + zoomed inset window + bold bottom-left label/icon) mode
-       - `mika-callout-notes` — monochrome artwork backdrop + rounded solid callout pills with thin leader lines / mini floating window
-     - **POV Tutorial (`[-Nj1QF0NE7Y]/images/`):**
-       - `pov-title-ghost` — high-contrast matte canvas with faint ghosted monochrome background art, tiny corner notes, `step N:` kicker, bold wide centered title, horizontal arrow + `Part X/5`
-       - `pov-card-columns` — 2- or 3-column poster split with vertical hairlines, inverted top pill, bold 2-line title, bordered monochrome box, overlapping circular number badge (`1`, `2`, `3`)
-       - `pov-framed-quote` — matte poster with tiny vertical side captions framing either bordered panel(s) + inverted quote bar, or `split-wrap` text wrapping left & right around a tilted center image
-       - `pov-study-formula` — dark `#141414` editorial study screen with micro-label, top-right timer/tag, optional left-sidebar numbered formula, side-by-side monochrome plates w/ corner tags, bottom segmented progress bar
-     - **Why ZZZ (`[y08Wek1FgOU]/images/`):**
-       - `zzz-hud-window` — solid poster with ZZZ HUD registration marks (corner ticks, left/right centered vertical notches, hairline coords) framing a bordered media window w/ top header tag + `×` (or bottom cutout tab)
-       - `zzz-chapter-block` — solid poster w/ ZZZ edge registration marks + massive punchy chapter headline + tucked inverted sub-badge (`level 1`, `level 2`)
-       - `zzz-poster-strip` — 3–5 tall vertical monochrome poster panels w/ crisp `4px` borders + magazine top headers (or `collage` grid mode w/ giant centered headline punched across the middle)
-       - `zzz-sidebar-venn` — `rail` mode (rotated vertical sidebar strip `1. EDGES` + optional rule-of-thirds overlay over monochrome media) or `venn` mode (pure `#000000` canvas, 3 overlapping `#FFFFFF`-stroked Venn circles + centered labels + ZZZ edge ticks)
-3. **Typography: `AllRoundGothic` Exclusively**
+2. **ONLY Use the Official Picture Frames in `assets/picture-frames/`**
+   - **NEVER** invent, substitute, or hand-draw custom OS window frames, borders, scrub bars, or picture frames!
+   - **ONLY** place frames from [`assets/picture-frames/`](./assets/picture-frames/) (`Picture Frames_1.png` through `Picture Frames_27.png` — 9 styles × 3 aspect ratios: square, landscape, portrait — plus master vector file `Picture Frames.ai`).
+   - Always pick the matching aspect-ratio PNG (`_1/_4/_7/...` square, `_2/_5/_8/...` landscape, `_3/_6/_9/...` portrait) and scale uniformly — never stretch frame chrome.
+   - Full catalog: [references/picture-frames.md](./references/picture-frames.md).
+3. **Draw Inspiration From ALL 35 `/images` Folders (19,992 Scenes)**
+   - Use any of the **12 core templates** + **4 cross-folder extensions** documented in [references/folder-styles.md](./references/folder-styles.md):
+     - **Mika Pikazo / Graphic Pop:** `mika-chapter`, `mika-quad-pill`, `mika-window-compare`, `mika-callout-notes`
+     - **POV Tutorial / Study Formula:** `pov-title-ghost`, `pov-card-columns`, `pov-framed-quote`, `pov-study-formula`
+     - **Why ZZZ / HUD Posters:** `zzz-hud-window`, `zzz-chapter-block`, `zzz-poster-strip`, `zzz-sidebar-venn`
+     - **Cross-Folder Extensions (All Remaining 32 Folders):**
+       - Split dual-plate comparison (`photograph` vs `3D` / `3D PRINTER` vs `UV PRINTER`) framed in `Picture Frames_8.png` / `_5.png`
+       - Keycap shortcut callouts (`CTRL+N`, `ALT+CLICK`, `HOLD SHIFT`) + `Picture Frames_22/_23/_24.png` transform bounding boxes
+       - Artist-study bottom step timeline (`1 Study -> 2 Line art -> 3 Color -> 4 Finish`) + floating PiP `tip:` card
+       - Top-center chapter capsule (`1. TRACE WARM-UP`, `⑤ FINISHING TOUCHES`) & floating layer-stack diagram card
+4. **Typography: `AllRoundGothic` Exclusively**
    - Use `AllRoundGothic-Bold`, `AllRoundGothic-Demi`, `AllRoundGothic-Medium`, `AllRoundGothic-Book`, and `AllRoundGothic-BoldOblique` exclusively on every text layer.
-4. **Icons: Monochrome Simple Icons (`https://simpleicons.org/`)**
+5. **Icons: Monochrome Simple Icons (`https://simpleicons.org/`)**
    - Pull official vector icons from `https://cdn.simpleicons.org/<slug>/FFFFFF` (or `000000`), rasterize with `rsvg-convert`, and embed as `SmartObject` layers.
-5. **Always Deliver BOTH Editable Multi-Layer `.psd` + 1280×720 `.png` & Print Folder Path**
-   - Build every thumbnail via `photocraft-cli` as separate live editable `Shape`, `Type`, and `SmartObject` layers (so the user can recolor any single focal layer in 1 click!), export a 1280×720 `.png` preview, visually inspect it, and print the exact output folder path.
+6. **Always Deliver BOTH Editable Multi-Layer `.psd` + 1280×720 `.png` & Print Folder Path**
+   - Build every thumbnail via `photocraft-cli` as separate live editable `Shape`, `Type`, and `SmartObject` layers, export a 1280×720 `.png` preview, visually inspect it, and print the exact output folder path.
 
 ---
 
@@ -84,6 +78,7 @@ python3 "$SCRIPT" zzz-sidebar-venn --out out/Z04_venn.psd --mode venn --labels "
 
 ---
 
-## References
-- **Complete 3-Folder Style Taxonomy**: [references/folder-styles.md](./references/folder-styles.md)
-- **Builder Script (All 12 Templates)**: [scripts/build_tppo_bw_thumb.py](./scripts/build_tppo_bw_thumb.py)
+## Assets & References
+- **Official Picture Frames Library (27 PNGs + `.ai` — ONLY allowed frames):** [assets/picture-frames/](./assets/picture-frames/) & [references/picture-frames.md](./references/picture-frames.md)
+- **Complete 35-Folder Style Taxonomy (19,992 scenes):** [references/folder-styles.md](./references/folder-styles.md)
+- **Builder Script:** [scripts/build_tppo_bw_thumb.py](./scripts/build_tppo_bw_thumb.py)
