@@ -1,0 +1,383 @@
+{
+  "scene": "Scene-003",
+  "source_clip": "Copying other’s art to learn their secrets ｜ Mogoon (モ誰) Artist Study [FgqpVKzuiXM]-Scene-003.mp4",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_s": 1.0833333333333333,
+  "frames": 26,
+  "tooling": {
+    "analysis": "reference-video-recreation/scripts/analyze.sh (ffmpeg + ImageMagick, frame-accurate strips)",
+    "design_psd": "photocraft-cli (scene-003.psd: frame-1 visible placeholder shapes only)",
+    "animation": "effectcraft-cli (.ecproj fully native; scripts/build_scene_003.py reproducible)"
+  },
+  "colors": {
+    "background": "#000000",
+    "x_text": "#E7E9EA",
+    "x_secondary": "#71767B",
+    "x_hash": "#8B98A5",
+    "avatar_fg": "#0F1419",
+    "vline_left": "#272727",
+    "vline_right": "#252525",
+    "card_dividers": {
+      "col1": "#101010",
+      "col2": "#1F1F1F",
+      "col3": "#18181A"
+    },
+    "placeholder_avg_fills": {
+      "C1": [
+        "#73818A (slot -1)",
+        "#4B5F74 (0)",
+        "#6D6F90 (1)",
+        "#718188 (2)"
+      ],
+      "C2": [
+        "#B7B5B8 (slot -1, wide 247)",
+        "#68636A (0)",
+        "#8B838B (1)"
+      ],
+      "C3": [
+        "#F9F9F9 (slot -1, wide 212)",
+        "#B8A1BC (0)",
+        "#4E3853 (1)",
+        "#AD95AB (2)"
+      ]
+    }
+  },
+  "typography": {
+    "name": "Noto Sans CJK JP Bold 26.5px vScale 68% (ink 23x7 ref px)",
+    "handle": "AllRoundGothic-Medium 14.5px #71767B",
+    "caption": "Noto Sans CJK JP Medium 16.5px",
+    "hash": "AllRoundGothic-Medium 16.7px #8B98A5",
+    "action_icons": "DejaVu Sans 22-27px #71767B",
+    "action_counts": "AllRoundGothic-Medium 14.5px #71767B",
+    "all_left_aligned": true
+  },
+  "layout_ref_px_854x480": {
+    "columns": [
+      {
+        "id": 1,
+        "x0": 0,
+        "w": 282,
+        "img_x": 35,
+        "avatar_cx": 17.5,
+        "text_x": 35
+      },
+      {
+        "id": 2,
+        "x0": 282,
+        "w": 293,
+        "img_x": 37,
+        "avatar_cx": 18.5,
+        "text_x": 37
+      },
+      {
+        "id": 3,
+        "x0": 575,
+        "w": 279,
+        "img_x": 39,
+        "avatar_cx": 21,
+        "text_x": 39
+      }
+    ],
+    "vertical_separators_x": [
+      281,
+      574
+    ],
+    "image_pitch_y": 314,
+    "image_height": 251,
+    "image_radius": 10,
+    "wide_cards": {
+      "C2_slot-1": [
+        247,
+        319
+      ],
+      "C3_slot-1": [
+        212,
+        614
+      ]
+    },
+    "avatar_d": 24,
+    "text_baselines_rel_image_top": {
+      "col1": {
+        "name": -28.5,
+        "handle": -28.5,
+        "caption": -17.8,
+        "hash": -8.0,
+        "icons": 265.3,
+        "counts": 263.2
+      },
+      "col2_3": {
+        "name": -27.5,
+        "handle": -27.5,
+        "caption": -16.8,
+        "hash": -7.0,
+        "icons": 265.3,
+        "counts": 263.2
+      }
+    },
+    "header_x_offsets_rel_text_x": {
+      "handle": 23,
+      "icons": [
+        0.93,
+        60,
+        128.3,
+        197.5
+      ],
+      "counts": [
+        15.5,
+        75.5,
+        143.5
+      ]
+    },
+    "card_divider_y_rel_image_top": 271.5,
+    "card_divider_h_ref_px": 2
+  },
+  "cards": {
+    "C1": [
+      {
+        "slot": -1,
+        "caption": "25日目,天童アリス",
+        "date": "May 16",
+        "counts": [
+          "85",
+          "21.3K",
+          "137.5K"
+        ]
+      },
+      {
+        "slot": 0,
+        "caption": "28日目,天童アリス",
+        "date": "May 15",
+        "counts": [
+          "52",
+          "11.2K",
+          "80.3K"
+        ]
+      },
+      {
+        "slot": 1,
+        "caption": "27日目,空崎ヒナ",
+        "date": "May 14",
+        "counts": [
+          "54",
+          "14.4K",
+          "95.2K"
+        ]
+      },
+      {
+        "slot": 2,
+        "caption": "26日目,一之瀬アスナ",
+        "date": "May 13",
+        "counts": [
+          "63",
+          "12.1K",
+          "88.4K"
+        ]
+      }
+    ],
+    "C2": [
+      {
+        "slot": -1,
+        "caption": "36日目,フォーミダブル",
+        "date": "May 22",
+        "counts": [
+          "60",
+          "12.8K",
+          "90.6K"
+        ],
+        "wide": 247
+      },
+      {
+        "slot": 0,
+        "caption": "35日目,マシュ・キリエライト",
+        "date": "May 22",
+        "counts": [
+          "41",
+          "11.8K",
+          "77K"
+        ]
+      },
+      {
+        "slot": 1,
+        "caption": "34日目,風雲桜",
+        "date": "May 21",
+        "counts": [
+          "33",
+          "9.2K",
+          "61K"
+        ]
+      }
+    ],
+    "C3": [
+      {
+        "slot": -1,
+        "caption": "100日目,双葉杏",
+        "date": "Jul 26",
+        "counts": [
+          "186",
+          "6,202",
+          "41.1K"
+        ],
+        "wide": 212
+      },
+      {
+        "slot": 0,
+        "caption": "99日目,砂塚あきら",
+        "date": "Jul 25",
+        "counts": [
+          "79",
+          "14.7K",
+          "113.2K"
+        ]
+      },
+      {
+        "slot": 1,
+        "caption": "98日目,燐々崎美露",
+        "date": "Jul 24",
+        "counts": [
+          "90",
+          "20.2K",
+          "143.0K"
+        ]
+      },
+      {
+        "slot": 2,
+        "caption": "97日目,有栖川夏葉",
+        "date": "Jul 23",
+        "counts": [
+          "71",
+          "16.4K",
+          "121.6K"
+        ]
+      }
+    ]
+  },
+  "animations": [
+    {
+      "name": "continuous-feed-scroll-3-columns",
+      "description": "All three columns are continuous vertical card strips (3 nested comps FEED_C1/2/3, each full 1080 height, 3 separate scroll speeds, including the recording jump-cuts). Content nulls CNT_Cn are keyframed per frame in reference px (x2.25 vertically).",
+      "offset_ref_px_by_frame_1based": {
+        "C1": [
+          92,
+          92,
+          92,
+          92,
+          92,
+          92,
+          92,
+          92,
+          90,
+          71,
+          -15,
+          -64,
+          -103,
+          -127,
+          -147,
+          -150,
+          -152,
+          -153,
+          -153,
+          -153,
+          -153,
+          -153,
+          -153,
+          -153,
+          -153,
+          -168
+        ],
+        "C2": [
+          -7,
+          -7,
+          -7,
+          -7,
+          -7,
+          -1,
+          28,
+          70,
+          126,
+          191,
+          304,
+          330,
+          336,
+          336,
+          336,
+          336,
+          336,
+          336,
+          336,
+          336,
+          336,
+          336,
+          344,
+          355,
+          382,
+          382
+        ],
+        "C3": [
+          127,
+          78,
+          78,
+          73,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          70,
+          36,
+          36,
+          -94,
+          -162,
+          -250,
+          -250,
+          -265,
+          -272,
+          -272,
+          -272,
+          -272,
+          -272,
+          -272
+        ]
+      },
+      "content_y": "offset + slot*314",
+      "ease": "linear per-frame keys (measured)"
+    }
+  ],
+  "placeholder_slots": [
+    {
+      "names": "PLACEHOLDER_FEED_C{1,2,3}_S{-1,0,1,2}",
+      "role": "X-feed post artwork (rounded rect r10, 189x251; C2 slot -1 247w; C3 slot -1 212w)",
+      "swap": "replace rounded-rect shape with screenshot/art (fill currently sampled average colour)"
+    },
+    {
+      "names": "AVATAR_C{n}_S{k} + AVATAR_FG_C{n}_S{k}",
+      "role": "white avatar circle d=24 + dark inner dot",
+      "swap": "replace with real avatar"
+    }
+  ],
+  "assumptions": [
+    "Off-screen card captions/dates/counts that never appear in the 26 frames are inferred from the visible numbering sequence and neighbouring rows (C1 slot -1; C1 slot 2 counts; C3 slot -1 caption; C2 slot 1 counts; C3 slot 1/2 counts).",
+    "Image areas are flat average-colour placeholders by requirement; the sampled fill is the mean of the visible artwork area, so internal artwork detail/brightness variation is intentionally not reproduced.",
+    "Tiny 7px header text was calibrated against ink bounding boxes (name vScale 68% to match 23x7 ref px ink)."
+  ],
+  "files": {
+    "psd": "scene-003.psd",
+    "ecproj": "scene-003.ecproj",
+    "jsx": "animate-003.jsx",
+    "builder": "scripts/build_scene_003.py",
+    "previews": [
+      "preview_f00.png",
+      "preview_f04.png",
+      "preview_f12.png",
+      "preview_f16.png",
+      "preview_f20.png",
+      "preview_f25.png"
+    ]
+  }
+}

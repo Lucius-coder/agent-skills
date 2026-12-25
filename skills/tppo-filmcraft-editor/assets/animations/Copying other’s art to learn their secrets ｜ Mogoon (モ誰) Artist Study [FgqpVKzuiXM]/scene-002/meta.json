@@ -1,0 +1,280 @@
+{
+  "scene": "Scene-002",
+  "source_clip": "Copying other’s art to learn their secrets ｜ Mogoon (モ誰) Artist Study [FgqpVKzuiXM]-Scene-002.mp4",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_s": 5.5,
+  "frames": 132,
+  "tooling": {
+    "analysis": "reference-video-recreation/scripts/analyze.sh (ffmpeg + ImageMagick, frame-accurate strips)",
+    "design_psd": "photocraft-cli (scene-002.psd: shapes only)",
+    "animation": "effectcraft-cli (.ecproj; scripts/build_scene_002.py reproducible)"
+  },
+  "colors": {
+    "background": "#000000",
+    "brand_purple": "#B505FF",
+    "cell_placeholders": [
+      "#773840",
+      "#778DB2",
+      "#563E39",
+      "#8B7C79",
+      "#685C72",
+      "#634849",
+      "#423336",
+      "#57596D",
+      "#746681"
+    ]
+  },
+  "typography": {
+    "title": "AllRoundGothic-Bold + Noto Sans CJK JP Bold (brackets 100pt/105% squeeze)",
+    "chrome": "AllRoundGothic-Medium",
+    "feed": "AllRoundGothic + Noto Sans CJK JP + DejaVu Sans icons"
+  },
+  "layout_ref_px_854x480": {
+    "collage_grid": {
+      "x_edges": [
+        0,
+        154.5,
+        302.5,
+        511.5,
+        681.5,
+        854
+      ],
+      "row_split_y": 241.5,
+      "cells": 9
+    },
+    "chrome_pills": {
+      "TL": [
+        9,
+        16,
+        117,
+        16
+      ],
+      "BL": [
+        8,
+        450,
+        78,
+        16
+      ],
+      "B2": [
+        216,
+        451,
+        68,
+        14
+      ]
+    },
+    "title_pill": [
+      241,
+      205,
+      371,
+      70
+    ],
+    "title_ink": [
+      280,
+      220,
+      573,
+      264
+    ],
+    "feed_columns": [
+      {
+        "id": 1,
+        "x0": 0,
+        "w": 298,
+        "img_x": 35,
+        "img": [
+          189,
+          251
+        ],
+        "pitch": 314
+      },
+      {
+        "id": 2,
+        "x0": 296,
+        "w": 284,
+        "img_x": 23,
+        "img": [
+          189,
+          225
+        ],
+        "pitch": 289
+      },
+      {
+        "id": 3,
+        "x0": 580,
+        "w": 274,
+        "img_x": 34,
+        "img": [
+          212,
+          250
+        ],
+        "pitch": 314
+      }
+    ]
+  },
+  "animations": [
+    {
+      "name": "intro-blur-exposure-reveal",
+      "frames": "1-10",
+      "blur_sigma_comp_px": {
+        "1": 54,
+        "2": 27,
+        "3": 15.7,
+        "4": 11.2,
+        "5": 9.0,
+        "6": 6.7,
+        "7": 4.5,
+        "8": 2.25,
+        "9": 0.9,
+        "10": 0
+      },
+      "brightness_keys": {
+        "1": 22,
+        "2": 14.5,
+        "3": 15.5,
+        "4": 13.6,
+        "5": 11.4,
+        "6": 8.8,
+        "7": 6.5,
+        "8": 4.1,
+        "9": 1.6,
+        "10": 0
+      },
+      "ease": "measured per-frame keys"
+    },
+    {
+      "name": "slow-zoom-out",
+      "frames": "10-132",
+      "scale_pct": {
+        "10": 100,
+        "93": 97.1,
+        "132": 95.74
+      },
+      "ease": "linear, centered at comp center (matches TL pill drift 0.15 ref px/frame)"
+    },
+    {
+      "name": "feed-col1-enter-from-bottom",
+      "frames": "94-132",
+      "panel_top_ref_px": {
+        "94": 462,
+        "95": 421,
+        "96": 355,
+        "97": 290,
+        "98": 241,
+        "99": 201,
+        "100": 167,
+        "101": 144,
+        "102": 120,
+        "103": 102,
+        "104": 86,
+        "105": 72,
+        "106": 58,
+        "107": 47,
+        "108": 36,
+        "109": 26,
+        "110": 16,
+        "111": 13,
+        "112": 6,
+        "113": 0
+      },
+      "header_drift_after_113": "-2.5 px/frame (header scrolls out)",
+      "content_scroll_offsets_ref_px": "see scripts/build_scene_002.py O1 table (per-frame keys 94-132, incl. jump at 126)"
+    },
+    {
+      "name": "feed-col2-enter-from-top",
+      "frames": "103-132",
+      "panel_bottom_ref_px": {
+        "103": 243,
+        "104": 282,
+        "105": 314,
+        "106": 339,
+        "107": 361,
+        "108": 379,
+        "109": 396,
+        "110": 410,
+        "111": 422,
+        "112": 433,
+        "113": 443,
+        "114": 451,
+        "115": 459,
+        "116": 466,
+        "117": 472,
+        "118": 477,
+        "119": 480
+      },
+      "content_scroll_offsets_ref_px": "O2 table (content slides down / scrolls toward profile top; jump at 126)"
+    },
+    {
+      "name": "feed-col3-enter-from-bottom",
+      "frames": "103-132",
+      "panel_top_ref_px": {
+        "103": 464,
+        "104": 428,
+        "105": 367,
+        "106": 299,
+        "107": 250,
+        "108": 209,
+        "109": 175,
+        "110": 148,
+        "111": 122,
+        "112": 106,
+        "113": 92,
+        "114": 75,
+        "115": 62,
+        "116": 51,
+        "117": 41,
+        "118": 32,
+        "119": 24,
+        "120": 19,
+        "121": 11,
+        "122": 6,
+        "123": 0
+      },
+      "header_drift_after_123": "-5..-4 px/frame then -30",
+      "content_scroll_offsets_ref_px": "O3 table (incl. jump at 130)"
+    }
+  ],
+  "placeholder_slots": [
+    {
+      "names": "PLACEHOLDER_01..PLACEHOLDER_09",
+      "role": "collage 2-row grid of 9 artwork cells (5 columns; col5 full-height)",
+      "swap": "replace rect shape fill with artwork image"
+    },
+    {
+      "names": "PLACEHOLDER_FEED_C{1,2,3}_{0..6}",
+      "role": "X-profile feed post images (rounded rect 10px radius)",
+      "swap": "replace rect shape with screenshot/art"
+    },
+    {
+      "names": "AVATAR_C{1,2,3}_{0..6} + AVATAR_FG",
+      "role": "profile avatars (white circle + dark inner)",
+      "swap": "replace with real avatar"
+    }
+  ],
+  "assumptions": [
+    "Micro-label text inside B2 chrome pill is illegible at 854x480; approximated as '件数: 18795052' (inferred).",
+    "Tiny sub-labels above the title pill are 4px tall in reference; approximated as 'mo' and 'dare' (inferred).",
+    "X-feed post captions/counts are approximated from legible frames; feed columns are placeholder-card based (no baked screenshots).",
+    "Feed scroll offsets are measured per-frame (row-signature correlation + block tracking) up to recording jump-cuts at frames 110-111, 125-126, 129-130; those jumps are preserved as content discontinuities."
+  ],
+  "files": {
+    "psd": "scene-002.psd",
+    "ecproj": "scene-002.ecproj",
+    "jsx": "animate-002.jsx",
+    "builder": "scripts/build_scene_002.py",
+    "previews": [
+      "preview_f00.png",
+      "preview_f09.png",
+      "preview_f60.png",
+      "preview_f92.png",
+      "preview_f94.png",
+      "preview_f102.png",
+      "preview_f113.png",
+      "preview_f119.png",
+      "preview_f126.png",
+      "preview_f131.png"
+    ]
+  }
+}

@@ -141,17 +141,17 @@ All **10 unique `AllRoundGothic` font weights/obliques** are bundled directly in
 
 ## EffectCraft Frame-by-Frame Animation Library (`assets/animations/`)
 
-Reusable **`.psd` → EffectCraft `.ecproj`** animations reverse-engineered **frame by frame** (`1920×1080 @ 24 fps`, strict pure Black & White, `AllRoundGothic` exclusively) following the free local open-source **`kelano86/reverse-video`** methodology (NOT HeyGen):
+Reusable **`.psd` → EffectCraft `.ecproj`** animations reverse-engineered **frame by frame** (`1920×1080 @ 24 fps`) following the free local open-source **`kelano86/reverse-video`** methodology (NOT HeyGen). These recreations match the reference's **true colors** (the pure-B&W rule applies to the thumbnail / FilmCraft-editor workflows, not to reference recreations). Typography: `AllRoundGothic` (Latin, UI, kinetic overlay) + `Noto Sans CJK JP` (Japanese); fonts bundled in `assets/fonts/`. Scene-by-scene recreations live in `assets/animations/<Video>/scene-NNN/` (`scene-NNN.psd`, `scene-NNN.ecproj`, `animate-NNN.jsx`, `meta.json`, `SPEC.md`, `preview_fNN.png`), built by `scripts/build_scene_NNN.py`; progress is tracked with `scripts/set_progress.py` (see `CATALOG.md` for the scene list and status).
 
 - **Source Video Folder:** [`assets/animations/Copying other’s art to learn their secrets ｜ Mogoon (モ誰) Artist Study [FgqpVKzuiXM]/`](./assets/animations/Copying%20other%E2%80%99s%20art%20to%20learn%20their%20secrets%20%EF%BD%9C%20Mogoon%20%28%E3%83%A2%E8%AA%B0%29%20Artist%20Study%20%5BFgqpVKzuiXM%5D/CATALOG.md)
 - **Zero Baked Images (Placeholder-Only Contract):** Every image/video slot is a clean swappable shape layer named `PLACEHOLDER_01`, `PLACEHOLDER_02`, … (with separate `_GuideA`, `_GuideB`, `_Label` helper layers). To customize any animation inside EffectCraft, **replace only the placeholder shape/box** with your own footage/image and hide/delete the guide layers.
-- **Organization Rule:** Each animation lives inside its own numbered subfolder (`animation_01_<slug>/`, `animation_02_<slug>/`, …) containing:
-  - `animation_XX.psd` — editable multi-layer design source
-  - `animation_XX.ecproj` — EffectCraft project with imported PSD layers & 24 fps keyframes
-  - `animate_XX.jsx` — reproducible ExtendScript keyframe builder
-  - `preview_XX.png` — rendered QA midpoint frame
-  - `meta.json` — source scenes, timing, easing curve, and exact placeholder coordinates
-- **Generator Script:** [scripts/build_mogoon_effectcraft_animations.py](./scripts/build_mogoon_effectcraft_animations.py)
+- **Organization Rule:** Each scene lives in its own numbered subfolder (`scene-NNN/`) containing:
+  - `scene-NNN.psd` — editable multi-layer design source (frame-1 visible placeholder shapes)
+  - `scene-NNN.ecproj` — EffectCraft project (native layers + per-frame keyframes, 24 fps)
+  - `animate-NNN.jsx` — reproducible ExtendScript keyframe builder
+  - `preview_fNN.png` — rendered QA frames (960 px max side)
+  - `meta.json` — layout/timing/placeholder slots/assumptions; `SPEC.md` — detailed spec for complex scenes
+- **Builder Scripts:** `scripts/build_scene_animations.py` (scene-001), `scripts/build_scene_002.py` … `scripts/build_scene_005.py` (one per completed scene; each rebuilds its `.psd`, `.ecproj` and `.jsx` deterministically)
 
 ---
 

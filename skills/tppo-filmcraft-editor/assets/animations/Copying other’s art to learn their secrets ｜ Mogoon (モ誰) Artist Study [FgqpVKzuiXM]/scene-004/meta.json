@@ -1,0 +1,567 @@
+{
+  "scene": "Scene-004",
+  "source_clip": "Copying other’s art to learn their secrets ｜ Mogoon (モ誰) Artist Study [FgqpVKzuiXM]-Scene-004.mp4",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_s": 2.2916666666666665,
+  "frames": 55,
+  "tooling": {
+    "analysis": "reference-video-recreation/scripts/analyze.sh (ffmpeg + ImageMagick, frame-accurate strips)",
+    "design_psd": "photocraft-cli (scene-004.psd: frame-1 visible placeholder shapes only)",
+    "animation": "effectcraft-cli (.ecproj fully native; scripts/build_scene_004.py reproducible)"
+  },
+  "colors": {
+    "background": "#000000",
+    "x_text": "#E7E9EA",
+    "x_secondary": "#71767B",
+    "x_hash": "#8B98A5",
+    "avatar_fg": "#0F1419",
+    "vline_left": "#272727",
+    "vline_right": "#262626",
+    "card_dividers": {
+      "col1": "#242424",
+      "col2": "#191919",
+      "col3": "#1E1E1E"
+    },
+    "placeholder_avg_fills": {
+      "C1": [
+        "#777291 (S0)",
+        "#7E7D7E (S1)",
+        "#948890 (S2)",
+        "#533D3C (S3)",
+        "#746A73 (S4)"
+      ],
+      "C2": [
+        "#6A484A (S0)",
+        "#848F9C (S1)",
+        "#786F6A (S2)",
+        "#B5B2B6 (S3)",
+        "#CCCACC (S4)"
+      ],
+      "C3": [
+        "#48334C (S0)",
+        "#4C3751 (S1)",
+        "#A498B1 (S2)",
+        "#929AA4 (S3)",
+        "#725B65 (S4)",
+        "#C5BDCA (S5)"
+      ]
+    }
+  },
+  "typography": {
+    "name": "Noto Sans CJK JP Bold 26.5px vScale 68% (ink ~23x7 ref px)",
+    "handle": "AllRoundGothic-Medium 14.5px #71767B",
+    "caption": "Noto Sans CJK JP Medium 16.5px",
+    "hash": "AllRoundGothic-Medium 16.7px #8B98A5",
+    "action_icons": "DejaVu Sans 22-27px #71767B (○ ↻ ♡ ↗ approximations of X icons)",
+    "action_counts": "AllRoundGothic-Medium 14.5px #71767B",
+    "all_left_aligned": true
+  },
+  "layout_ref_px_854x480": {
+    "columns": [
+      {
+        "id": 1,
+        "x0": 0,
+        "w": 282,
+        "img_x": 35,
+        "avatar_cx": 17.5,
+        "text_x": 35
+      },
+      {
+        "id": 2,
+        "x0": 282,
+        "w": 293,
+        "img_x": 37,
+        "avatar_cx": 18.5,
+        "text_x": 37
+      },
+      {
+        "id": 3,
+        "x0": 575,
+        "w": 279,
+        "img_x": 39,
+        "avatar_cx": 21,
+        "text_x": 39
+      }
+    ],
+    "vertical_separators_x": [
+      281,
+      574
+    ],
+    "image_size_ref_px": [
+      189,
+      250
+    ],
+    "wide_card_C2_S3_size_ref_px": [
+      247,
+      245
+    ],
+    "image_pitch_y": 314,
+    "wide_C2_S3_next_card_top_offset": 310,
+    "image_radius": 10,
+    "avatar_d": 24,
+    "text_baselines_rel_image_top": {
+      "col1": {
+        "name": -28.5,
+        "handle": -28.5,
+        "caption": -17.8,
+        "hash": -8.0
+      },
+      "col2_3": {
+        "name": -27.5,
+        "handle": -27.5,
+        "caption": -16.8,
+        "hash": -7.0
+      }
+    },
+    "action_icons_baseline_rel_image_top": 265.3,
+    "action_counts_baseline_rel_image_top": 263.2,
+    "wide_card_layout_shift_ref_px": -5,
+    "card_divider_y_rel_image_top": 271.5,
+    "card_divider_h_ref_px": 1,
+    "header_x_offsets_rel_text_x": {
+      "handle": 23,
+      "icons": {
+        "C1": [
+          0.93,
+          60,
+          128.3,
+          197.5
+        ],
+        "C2": [
+          0.93,
+          62,
+          132.3,
+          201.5
+        ],
+        "C3": [
+          0.93,
+          59,
+          127.3,
+          197.5
+        ]
+      },
+      "counts": {
+        "C1": [
+          15.5,
+          75.5,
+          143.5
+        ],
+        "C2": [
+          16.5,
+          76.5,
+          148.5
+        ],
+        "C3": [
+          14.5,
+          74.5,
+          142.5
+        ]
+      }
+    }
+  },
+  "cards": {
+    "C1": [
+      {
+        "slot": "S0",
+        "top_ref_px": 0.0,
+        "caption": "27日目,空崎ヒナ",
+        "date": "May 14",
+        "counts": [
+          "54",
+          "14.4K",
+          "95.2K"
+        ]
+      },
+      {
+        "slot": "S1",
+        "top_ref_px": 314.0,
+        "caption": "26日目,一之瀬アスナ",
+        "date": "May 13",
+        "counts": [
+          "94",
+          "20.7K",
+          "143.7K"
+        ]
+      },
+      {
+        "slot": "S2",
+        "top_ref_px": 628.0,
+        "caption": "25日目,角楯カリン",
+        "date": "May 12",
+        "counts": [
+          "67",
+          "12.6K",
+          "88.6K"
+        ]
+      },
+      {
+        "slot": "S3",
+        "top_ref_px": 942.0,
+        "caption": "24日目,ゴールドシップ",
+        "date": "May 11",
+        "counts": [
+          "101",
+          "20.2K",
+          "111.2K"
+        ]
+      },
+      {
+        "slot": "S4",
+        "top_ref_px": 1256.0,
+        "caption": "23日目,ダイワスカーレット",
+        "date": "May 10",
+        "counts": [
+          "58",
+          "13.8K",
+          "98.2K"
+        ]
+      }
+    ],
+    "C2": [
+      {
+        "slot": "S0",
+        "top_ref_px": 0.0,
+        "caption": "39日目,赤城",
+        "date": "May 26",
+        "counts": [
+          "62",
+          "13K",
+          "83K"
+        ]
+      },
+      {
+        "slot": "S1",
+        "top_ref_px": 314.0,
+        "caption": "38日目,大鳳",
+        "date": "May 25",
+        "counts": [
+          "110",
+          "16.8K",
+          "128.6K"
+        ]
+      },
+      {
+        "slot": "S2",
+        "top_ref_px": 628.0,
+        "caption": "37日目,セントルイス",
+        "date": "May 24",
+        "counts": [
+          "169",
+          "19.3K",
+          "148.2K"
+        ]
+      },
+      {
+        "slot": "S3",
+        "top_ref_px": 942.0,
+        "caption": "36日目,フォーミダブル",
+        "date": "May 23",
+        "counts": [
+          "60",
+          "12.8K",
+          "90.6K"
+        ],
+        "image_size_ref_px": [
+          247.0,
+          245.0
+        ]
+      },
+      {
+        "slot": "S4",
+        "top_ref_px": 1252.0,
+        "caption": "35日目,マシュ・キリエライト",
+        "date": "May 22",
+        "counts": [
+          "41",
+          "11.8K",
+          "77K"
+        ]
+      }
+    ],
+    "C3": [
+      {
+        "slot": "S0",
+        "top_ref_px": 0.0,
+        "caption": "99日目,砂塚あきら",
+        "date": "Jul 25",
+        "counts": [
+          "79",
+          "14.7K",
+          "113.2K"
+        ]
+      },
+      {
+        "slot": "S1",
+        "top_ref_px": 314.0,
+        "caption": "98日目,燐々崎美露",
+        "date": "Jul 24",
+        "counts": [
+          "90",
+          "20.2K",
+          "143.0K"
+        ]
+      },
+      {
+        "slot": "S2",
+        "top_ref_px": 628.0,
+        "caption": "97日目,有栖川夏葉",
+        "date": "Jul 23",
+        "counts": [
+          "65",
+          "16.2K",
+          "116.4K"
+        ]
+      },
+      {
+        "slot": "S3",
+        "top_ref_px": 942.0,
+        "caption": "96日目,風野灯織",
+        "date": "Jul 22",
+        "counts": [
+          "35",
+          "10.3K",
+          "76.6K"
+        ]
+      },
+      {
+        "slot": "S4",
+        "top_ref_px": 1256.0,
+        "caption": "95日目,樋口円香",
+        "date": "Jul 21",
+        "counts": [
+          "69",
+          "15.9K",
+          "107.3K"
+        ]
+      },
+      {
+        "slot": "S5",
+        "top_ref_px": 1570.0,
+        "caption": "94日目,芹沢あさひ",
+        "date": "Jul 20",
+        "counts": [
+          "52",
+          "14.8K",
+          "101.5K"
+        ]
+      }
+    ]
+  },
+  "animations": [
+    {
+      "name": "continuous-feed-scroll-3-columns",
+      "description": "Three nested comps FEED_C1/2/3 (full 1080 height) each contain one content null CNT_Cn keyed per frame (linear). Offset = screen y (ref px) of S0 image top; card image top = offset + card top_ref_px. Columns scroll independently (C1 downward through older posts; C2/C3 include upward scroll and jump-cuts, rest states in between).",
+      "offset_ref_px_by_frame_1based": {
+        "C1": [
+          -102.0,
+          -102.0,
+          -102.0,
+          -118.0,
+          -118.0,
+          -124.0,
+          -128.0,
+          -130.0,
+          -131.0,
+          -131.0,
+          -131.0,
+          -131.0,
+          -131.0,
+          -131.0,
+          -131.0,
+          -131.0,
+          -148.0,
+          -185.0,
+          -240.0,
+          -350.0,
+          -387.0,
+          -408.0,
+          -417.0,
+          -421.0,
+          -424.0,
+          -424.0,
+          -424.0,
+          -424.0,
+          -424.0,
+          -424.0,
+          -424.0,
+          -424.0,
+          -425.0,
+          -433.0,
+          -674.5,
+          -674.5,
+          -674.5,
+          -720.0,
+          -720.0,
+          -747.0,
+          -762.0,
+          -762.0,
+          -765.0,
+          -765.0,
+          -765.0,
+          -765.0,
+          -765.0,
+          -765.0,
+          -765.0,
+          -765.0,
+          -765.0,
+          -783.0,
+          -844.5,
+          -844.5,
+          -889.0
+        ],
+        "C2": [
+          -822.0,
+          -822.0,
+          -822.0,
+          -622.0,
+          -622.0,
+          -622.0,
+          -622.0,
+          -622.0,
+          -622.0,
+          -622.0,
+          -622.0,
+          -622.0,
+          -619.0,
+          -619.0,
+          -619.0,
+          -592.5,
+          -559.0,
+          -559.0,
+          -507.0,
+          -507.0,
+          -444.0,
+          -444.0,
+          -444.0,
+          -329.0,
+          -329.0,
+          -329.0,
+          -329.0,
+          -329.0,
+          -329.0,
+          -328.0,
+          -328.0,
+          -311.0,
+          -311.0,
+          -240.0,
+          -240.0,
+          -51.0,
+          -51.0,
+          11.0,
+          11.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          14.0,
+          14.0,
+          16.0,
+          23.0,
+          23.0,
+          23.0
+        ],
+        "C3": [
+          -271.0,
+          -271.0,
+          -271.5,
+          -14.0,
+          -14.0,
+          -76.0,
+          -145.5,
+          -255.0,
+          -255.0,
+          -283.0,
+          -610.5,
+          -612.5,
+          -613.0,
+          -613.0,
+          -613.0,
+          -613.0,
+          -613.0,
+          -613.0,
+          -613.0,
+          -616.0,
+          -637.0,
+          -681.0,
+          -811.0,
+          -811.0,
+          -869.5,
+          -914.5,
+          -948.0,
+          -952.0,
+          -954.0,
+          -955.0,
+          -955.0,
+          -955.0,
+          -955.0,
+          -955.0,
+          -955.0,
+          -955.0,
+          -955.0,
+          -955.0,
+          -976.0,
+          -1093.5,
+          -1093.5,
+          -1167.0,
+          -1270.0,
+          -1289.0,
+          -1294.0,
+          -1296.0,
+          -1296.5,
+          -1296.5,
+          -1296.5,
+          -1296.5,
+          -1296.5,
+          -1296.5,
+          -1296.5,
+          -1296.5,
+          -1307.0
+        ]
+      },
+      "ease": "linear per-frame keys (measured from avatar centres + card image edges + dividers)"
+    }
+  ],
+  "placeholder_slots": [
+    {
+      "names": "PLACEHOLDER_FEED_C{1,2,3}_S{0..}",
+      "role": "X-feed post artwork (rounded rect r10, 189x250; C2 S3 wide 247x245)",
+      "swap": "replace rounded-rect shape with screenshot/art (fill currently sampled average colour)"
+    },
+    {
+      "names": "AVATAR_C{n}_{s} + AVATAR_FG_C{n}_{s}",
+      "role": "white avatar circle d=24 + dark inner dot",
+      "swap": "replace with real avatar"
+    }
+  ],
+  "assumptions": [
+    "Off-screen captions/dates/counts that never appear in the 55 frames are taken from scene-003 where the same feed post appeared earlier (C1 27日目; C2 35日目; C3 99日目) or filled with plausible values (C1 23日目 counts; C2 39日目 caption '赤城' — only the bottom few pixels of the caption row show at f53-55; C3 94日目 counts).",
+    "Image areas are flat average-colour placeholders by requirement; fills are means of the artwork area over visible rows at a frame where the card is visible.",
+    "Action icon glyphs ○ ↻ ♡ ↗ are font approximations (DejaVu Sans) of X's speech/retweet/like/share icons, same convention as scene-003.",
+    "All 55 frames were verified: every placeholder image block edge matches the reference within 2 ref px in all 3 columns."
+  ],
+  "files": {
+    "psd": "scene-004.psd",
+    "ecproj": "scene-004.ecproj",
+    "jsx": "animate-004.jsx",
+    "builder": "scripts/build_scene_004.py",
+    "previews": [
+      "preview_f00.png",
+      "preview_f04.png",
+      "preview_f12.png",
+      "preview_f25.png",
+      "preview_f36.png",
+      "preview_f46.png",
+      "preview_f54.png"
+    ]
+  }
+}

@@ -1,20 +1,14 @@
 # EffectCraft Animation Library — `Copying other’s art to learn their secrets ｜ Mogoon (モ誰) Artist Study [FgqpVKzuiXM]`
 
-All animations built as **multi-layer editable `.psd` → EffectCraft `.ecproj`** (1920×1080 @ **24 fps**, pure B&W `#000000`/`#FFFFFF`, **`AllRoundGothic`** bundled in `../../fonts/`).
+Scene-by-scene frame-accurate recreations of the reference video's animations in **EffectCraft** (1920×1080 @ 24 fps), true reference colors, true reference timing/easing.
+Image/artwork areas are swappable placeholder shapes (`PLACEHOLDER_*`) — zero baked artwork.
 
-> **Zero baked images:** Every media area is a swappable placeholder shape (`PLACEHOLDER_01`, `PLACEHOLDER_02`, …). Swap the placeholder shape in EffectCraft to drop in any clip/image.
+| Scene | Frames | Source clip | Animation summary | Files |
+|---|---:|---|---|---|
+| [scene-001](./scene-001/) | 18 | Scene-001 | kinetic word hard-cut swap "THIS" → "IS" (#B505FF on #000000, cut f13) | `.ecproj`, `meta.json`, previews |
+| [scene-002](./scene-002/) | 132 | Scene-002 | blurred/exposure cover-grid reveal → slow 3% zoom-out → 3-column X-profile feed panels enter from top/bottom and scroll (per-frame measured) | `.psd`, `.ecproj`, `animate-002.jsx`, `meta.json`, `SPEC.md`, previews |
+| [scene-003](./scene-003/) | 26 | Scene-003 | 3-column continuous X feed wall; per-frame measured scroll of 3 nested feed strips (C1/C2/C3 incl. jump-cuts), wide cards, native placeholder cards + text | `.psd`, `.ecproj`, `animate-003.jsx`, `meta.json`, `SPEC.md`, previews |
+| [scene-004](./scene-004/) | 55 | Scene-004 | 3-column X feed wall continued; independent per-frame measured scroll of 3 nested feed strips (C1/C2/C3, jump-cuts, rest states), wide card (36日目), 15 posts with native text/placeholder artwork | `.psd`, `.ecproj`, `animate-004.jsx`, `meta.json`, `SPEC.md`, previews |
+| [scene-005](./scene-005/) | 68 | Scene-005 | 3-column X feed wall continued (same feed, 18 posts incl. C2 slots above the fold 44日目..38日目, liked state, "..." menu dots) + kinetic overlay typography WHAT→KIND→OF→SUPER (AllRoundGothic-Bold, hard cuts f26/f38/f43/f57, two-tone pink/violet); part 1 of a 2-scene animation continued in scene-006 | `.psd`, `.ecproj`, `animate-005.jsx`, `meta.json`, `SPEC.md`, previews |
 
-| # | Animation | Scenes | Duration | Placeholders | Easing / Motion |
-|---:|---|---|---:|---:|---|
-| 01 | [`animation_01_kinetic-word-pop`](./animation_01_kinetic-word-pop/) | S001, S005, S006, S050, S123 | 2.5s (60f) | 0 | Pop overshoot (122% -> 97% -> 100% in 8f @ 24fps, 6f stagger per line) |
-| 02 | [`animation_02_collage-pill-reveal`](./animation_02_collage-pill-reveal/) | S002, S003, S004, S163 | 3.0s (72f) | 8 | Staggered vertical slide-in (2f offset, 10f glide) + center pill pop (14f..26f) |
-| 03 | [`animation_03_workflow-loop-diagram`](./animation_03_workflow-loop-diagram/) | S011 | 3.5s (84f) | 0 | Loop fade-in (10f) + 7 staggered node pops (5f interval, 60%->107%->100%) |
-| 04 | [`animation_04_chapter-card-slide`](./animation_04_chapter-card-slide/) | S014, S021, S044, S048, S063, S108, S127 | 2.0s (48f) | 0 | Full-screen horizontal slide transition (10f in, 28f hold, 10f out, zero blur) |
-| 05 | [`animation_05_callout-arrow-lock`](./animation_05_callout-arrow-lock/) | S033, S101 | 2.5s (60f) | 1 | Arrow reveal (6f..12f) + callout pill slide-left (8f..16f) |
-| 06 | [`animation_06_without-with-compare`](./animation_06_without-with-compare/) | S034, S035 | 2.8s (67f) | 2 | Opposing horizontal slides (left 0..12f, right 6..18f) |
-| 07 | [`animation_07_pip-light-ref-card`](./animation_07_pip-light-ref-card/) | S090, S091, S092, S124, S125, S126 | 3.0s (72f) | 3 | Staggered main + 2 stacked ref cards sliding from right + bottom pill rise |
-| 08 | [`animation_08_copy-original-split`](./animation_08_copy-original-split/) | S107, S160 | 2.8s (67f) | 2 | Opposite vertical slide-ins (COPY down 0..14f, ORIGINAL up 4..18f) + ±90° side labels |
-| 09 | [`animation_09_checklist-sidebar-reveal`](./animation_09_checklist-sidebar-reveal/) | S115 | 3.0s (72f) | 0 | Staggered left-to-right bullet slide-ins (8f interval, 80px glide) |
-| 10 | [`animation_10_blend-mode-rail-showcase`](./animation_10_blend-mode-rail-showcase/) | S142, S143, S144, S145 | 3.0s (72f) | 1 | Dual rail pill cascades (left 5f stagger, right 5f stagger, 8f slide) |
-| 11 | [`animation_11_filmstrip-diagonal-wipe`](./animation_11_filmstrip-diagonal-wipe/) | S158 | 2.5s (60f) | 9 | 3x3 grid diagonal sweep-in (2f stagger, -240/+240px vector glide) |
-| 12 | [`animation_12_diagonal-split-wipe`](./animation_12_diagonal-split-wipe/) | S078, S112, S128 | 1.5s (36f) | 2 | Corner-to-corner diagonal slide wipe (14f @ 24fps, zero blur) |
+Each scene folder contains `meta.json` (layout/timing/placeholder slots/assumptions) and `SPEC.md` where noted. Rebuild scripts: `scripts/build_scene_animations.py` (scene-001), `scripts/build_scene_002.py` (scene-002), `scripts/build_scene_003.py` (scene-003), `scripts/build_scene_004.py` (scene-004), `scripts/build_scene_005.py` (scene-005).

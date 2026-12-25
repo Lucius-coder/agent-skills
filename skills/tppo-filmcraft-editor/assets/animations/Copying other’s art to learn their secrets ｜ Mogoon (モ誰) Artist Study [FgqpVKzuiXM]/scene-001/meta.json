@@ -1,0 +1,100 @@
+{
+  "scene": "Scene-001",
+  "source_clip": "/home/lucius-coder/Videos/tppo/Copying other’s art to learn their secrets ｜ Mogoon (モ誰) Artist Study [FgqpVKzuiXM]/Copying other’s art to learn their secrets ｜ Mogoon (モ誰) Artist Study [FgqpVKzuiXM]-Scene-001.mp4",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_s": 0.75,
+  "frames": 18,
+  "colors": {
+    "background": "#000000",
+    "text": "#B505FF"
+  },
+  "typography": {
+    "family": "AllRoundGothic",
+    "weights": [
+      "Bold",
+      "Medium"
+    ],
+    "jp": "Noto Sans JP"
+  },
+  "animations": [
+    {
+      "name": "kinetic-word-swap",
+      "type": "hard-cut swap",
+      "cuts": [
+        {
+          "frame": 13,
+          "time_s": 0.5417
+        }
+      ],
+      "words": [
+        {
+          "text": "THIS",
+          "frames": "0-12",
+          "bbox_ref_854x480": [
+            261,
+            155,
+            329,
+            165
+          ],
+          "bbox_1080p": [
+            587,
+            349,
+            740,
+            371
+          ]
+        },
+        {
+          "text": "IS",
+          "frames": "13-17",
+          "bbox_ref_854x480": [
+            360,
+            155,
+            138,
+            165
+          ],
+          "bbox_1080p": [
+            809,
+            349,
+            310,
+            371
+          ]
+        }
+      ],
+      "easing": "none (hard cut)"
+    }
+  ],
+  "chrome": {
+    "top_left": {
+      "square_ref": [
+        28,
+        28,
+        4,
+        4
+      ],
+      "label": "Artist Study: Mogoon (モ誰)"
+    },
+    "bottom_left": {
+      "bbox_ref": [
+        27,
+        448,
+        84,
+        6
+      ],
+      "label": "Illustration Copy Practice --"
+    },
+    "bottom_right": {
+      "bbox_ref": [
+        230,
+        448,
+        50,
+        7
+      ],
+      "label": "12日目, 靈感降臨"
+    }
+  },
+  "asset_slots": []
+}
