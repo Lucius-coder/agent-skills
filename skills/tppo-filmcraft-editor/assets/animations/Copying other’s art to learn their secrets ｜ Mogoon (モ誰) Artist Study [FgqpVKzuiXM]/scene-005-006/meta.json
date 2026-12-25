@@ -1,0 +1,1338 @@
+{
+  "scene": "Scene-005-006",
+  "source_clip": "Copying other’s art to learn their secrets ｜ Mogoon (モ誰) Artist Study [FgqpVKzuiXM]-Scene-005.mp4 + -Scene-006.mp4 (one continuous animation)",
+  "source_frames": "frames 1-68 = Scene-005.mp4 f1-68; frames 69-137 = Scene-006.mp4 f1-69",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_s": 5.708333333333333,
+  "frames": 137,
+  "tooling": {
+    "analysis": "ffmpeg + ImageMagick + python3 stdlib pixel analysis",
+    "design_psd": "photocraft-cli (scene-005-006.psd: frame-1 visible placeholder shapes only)",
+    "animation": "effectcraft-cli (.ecproj fully native; scripts/build_scene_005_006.py reproducible)"
+  },
+  "colors": {
+    "background": "#000000",
+    "x_text": "#E7E9EA",
+    "x_secondary": "#71767B",
+    "x_hash": "#8B98A5",
+    "avatar_fg": "#0F1419",
+    "vline_left": "#272727",
+    "vline_right": "#262626",
+    "menu_dots": "#A8A8A8",
+    "like_heart": "#FA317D",
+    "like_count": "#C25577",
+    "card_dividers": {
+      "col1": "#242424",
+      "col2": "#191919",
+      "col3": "#1E1E1E"
+    },
+    "placeholder_avg_fills": {
+      "C1": [
+        "#4C3633 (S0 k=0)",
+        "#89858C (S1 k=1)",
+        "#5F4E58 (S2 k=2)",
+        "#A29098 (S3 k=3)",
+        "#80AECB (S4 k=4)",
+        "#7E8BA3 (S5 k=5)",
+        "#725337 (S6 k=6)",
+        "#AAB7C6 (S7 k=7)",
+        "#7F5E8A (S8 k=8)"
+      ],
+      "C2": [
+        "#490B11 (M9 k=-9)",
+        "#534B73 (M8 k=-8)",
+        "#302734 (M7 k=-7)",
+        "#787878 (M6 k=-6)",
+        "#5D514D (M5 k=-5)",
+        "#D3D0CF (S0 k=-4)",
+        "#6D6872 (S1 k=-3)",
+        "#4E2D51 (S2 k=-2)",
+        "#4A515B (S3 k=-1)",
+        "#6E5054 (S4 k=0)",
+        "#909CA9 (S5 k=1)"
+      ],
+      "C3": [
+        "#625260 (S0 k=0)",
+        "#C3BBC7 (S1 k=1)",
+        "#B27A7B (S2 k=2)",
+        "#B2B8CA (S3 k=3)",
+        "#7F8687 (S4 k=4)",
+        "#725D68 (S5 k=5)",
+        "#7A8D93 (S6 k=6)",
+        "#7A576D (S7 k=7)",
+        "#574951 (S8 k=8)",
+        "#4C3841 (S9 k=9)",
+        "#4B3945 (S10 k=10)"
+      ]
+    },
+    "overlay_fill": "animated hot-pink (#FF0CFD) <-> violet (#9F01FE) Gradient Overlay layer style; 3 stops (left/mid/right thirds) keyframed per frame from the reference"
+  },
+  "typography": {
+    "name": "Noto Sans CJK JP Bold 26.5px vScale 68%",
+    "handle": "AllRoundGothic-Medium 14.5px #71767B",
+    "caption": "Noto Sans CJK JP Medium 16.5px",
+    "hash": "AllRoundGothic-Medium 16.7px #8B98A5",
+    "action_icons": "DejaVu Sans 22/27/24/27px #71767B (○ ↻ ♡/♥ ↗); liked card C3 94日目 uses filled ♥ #FA317D",
+    "action_counts": "AllRoundGothic-Medium 14.5px #71767B (liked heart count #C25577)",
+    "overlay": "AllRoundGothic-Bold, ONE editable text layer per word (OV_WHAT, OV_KIND, OV_OF, OV_SUPER, OV_OPTIMIZED, OV_WORKFLOW, OV_DID, OV_HE, OV_HAVE?), uniform per-word hScale (56.75-68%), ink boxes matched to reference; fill = effectcraft Gradient Overlay layer style with keyframed gradient colours",
+    "all_left_aligned": true
+  },
+  "layout_ref_px_854x480": {
+    "columns": [
+      {
+        "id": 1,
+        "x0": 0,
+        "w": 277.5,
+        "img_x": 35,
+        "avatar_cx": 17.5,
+        "text_x": 35,
+        "clip_note": "comp width 277.5: clips the 2nd/3rd menu dots like the reference"
+      },
+      {
+        "id": 2,
+        "x0": 282,
+        "w": 293,
+        "img_x": 37,
+        "avatar_cx": 18.5,
+        "text_x": 37
+      },
+      {
+        "id": 3,
+        "x0": 575,
+        "w": 279,
+        "img_x": 39,
+        "avatar_cx": 21,
+        "text_x": 39,
+        "clip_note": "comp width 279: only a sliver of the 1st menu dot shows at the right edge"
+      }
+    ],
+    "vertical_separators_x": [
+      281,
+      574
+    ],
+    "image_size_ref_px": [
+      189,
+      250
+    ],
+    "image_pitch_y": 314,
+    "image_radius": 10,
+    "avatar_d": 24,
+    "menu_dots": {
+      "size_ref_px": 1.9,
+      "y_rel_image_top": -32.2,
+      "spacing_ref_px": 3.0,
+      "x_col_local": {
+        "C1": [
+          275.5,
+          278.5,
+          281.5
+        ],
+        "C2": [
+          277.5,
+          280.5,
+          283.5
+        ],
+        "C3": [
+          278.2,
+          281.2,
+          284.2
+        ]
+      }
+    },
+    "text_baselines_rel_image_top": {
+      "col1": {
+        "name": -28.5,
+        "handle": -28.5,
+        "caption": -17.8,
+        "hash": -8.0
+      },
+      "col2_3": {
+        "name": -27.5,
+        "handle": -27.5,
+        "caption": -16.8,
+        "hash": -7.0
+      }
+    },
+    "action_icons_baseline_rel_image_top": 265.3,
+    "action_counts_baseline_rel_image_top": 263.2,
+    "card_divider_y_rel_image_top": 271.5,
+    "card_divider_h_ref_px": 1,
+    "header_x_offsets_rel_text_x": {
+      "handle": 23,
+      "icons": {
+        "C1": [
+          0.93,
+          60,
+          128.3,
+          197.5
+        ],
+        "C2": [
+          0.93,
+          62,
+          132.3,
+          201.5
+        ],
+        "C3": [
+          0.93,
+          59,
+          127.3,
+          197.5
+        ]
+      },
+      "counts": {
+        "C1": [
+          15.5,
+          75.5,
+          143.5
+        ],
+        "C2": [
+          16.5,
+          76.5,
+          148.5
+        ],
+        "C3": [
+          14.5,
+          74.5,
+          142.5
+        ]
+      }
+    }
+  },
+  "cards": {
+    "C1": [
+      {
+        "slot": "S0",
+        "k": 0,
+        "top_ref_px": 0,
+        "fill": "#4C3633",
+        "caption": "24日目,ゴールドシップ",
+        "date": "May 11",
+        "counts": [
+          "101",
+          "20.2K",
+          "111.2K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S1",
+        "k": 1,
+        "top_ref_px": 314,
+        "fill": "#89858C",
+        "caption": "23日目,ダイワスカーレット",
+        "date": "May 10",
+        "counts": [
+          "77",
+          "19.2K",
+          "111.5K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S2",
+        "k": 2,
+        "top_ref_px": 628,
+        "fill": "#5F4E58",
+        "caption": "22日目,ライスシャワー",
+        "date": "May 9",
+        "counts": [
+          "74",
+          "17.3K",
+          "112.9K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S3",
+        "k": 3,
+        "top_ref_px": 942,
+        "fill": "#A29098",
+        "caption": "21日目,メジロマックイーン",
+        "date": "May 8",
+        "counts": [
+          "42",
+          "13.6K",
+          "80.8K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S4",
+        "k": 4,
+        "top_ref_px": 1256,
+        "fill": "#80AECB",
+        "caption": "20日目,猫(lumine)",
+        "date": "May 7",
+        "counts": [
+          "75",
+          "19.3K",
+          "126.8K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S5",
+        "k": 5,
+        "top_ref_px": 1570,
+        "fill": "#7E8BA3",
+        "caption": "19日目,タルタリヤ",
+        "date": "May 6",
+        "counts": [
+          "56",
+          "13.6K",
+          "78.5K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S6",
+        "k": 6,
+        "top_ref_px": 1884,
+        "fill": "#725337",
+        "caption": "18日目,雑談",
+        "date": "May 5",
+        "counts": [
+          "89",
+          "23.7K",
+          "131.7K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S7",
+        "k": 7,
+        "top_ref_px": 2198,
+        "fill": "#AAB7C6",
+        "caption": "17日目,神里綾華",
+        "date": "May 4",
+        "counts": [
+          "101",
+          "24.1K",
+          "158.4K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S8",
+        "k": 8,
+        "top_ref_px": 2512,
+        "fill": "#7F5E8A",
+        "caption": "16日目,八重神子",
+        "date": "May 3",
+        "counts": [
+          "99",
+          "24K",
+          "140.2K"
+        ],
+        "liked": false
+      }
+    ],
+    "C2": [
+      {
+        "slot": "M9",
+        "k": -9,
+        "top_ref_px": -2826,
+        "fill": "#490B11",
+        "caption": "48日目,？",
+        "date": "Jun 4",
+        "counts": [
+          "0",
+          "0",
+          "0"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "M8",
+        "k": -8,
+        "top_ref_px": -2512,
+        "fill": "#534B73",
+        "caption": "47日目,Avi",
+        "date": "Jun 3",
+        "counts": [
+          "33",
+          "7,816",
+          "67K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "M7",
+        "k": -7,
+        "top_ref_px": -2198,
+        "fill": "#302734",
+        "caption": "46日目,Jinx",
+        "date": "Jun 2",
+        "counts": [
+          "36",
+          "7,837",
+          "65K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "M6",
+        "k": -6,
+        "top_ref_px": -1884,
+        "fill": "#787878",
+        "caption": "45日目,ニーア オートマタ",
+        "date": "Jun 1",
+        "counts": [
+          "48",
+          "11.9K",
+          "72.0K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "M5",
+        "k": -5,
+        "top_ref_px": -1570,
+        "fill": "#5D514D",
+        "caption": "44日目,ライザ",
+        "date": "May 31",
+        "counts": [
+          "32",
+          "7,713",
+          "65.6K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S0",
+        "k": -4,
+        "top_ref_px": -1256,
+        "fill": "#D3D0CF",
+        "caption": "43日目,メイ",
+        "date": "May 30",
+        "counts": [
+          "37",
+          "10.2K",
+          "81.4K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S1",
+        "k": -3,
+        "top_ref_px": -942,
+        "fill": "#6D6872",
+        "caption": "42日目,ルリナ",
+        "date": "May 29",
+        "counts": [
+          "61",
+          "10.9K",
+          "78.1K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S2",
+        "k": -2,
+        "top_ref_px": -628,
+        "fill": "#4E2D51",
+        "caption": "41日目,マリィ",
+        "date": "May 28",
+        "counts": [
+          "48",
+          "10.3K",
+          "77.3K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S3",
+        "k": -1,
+        "top_ref_px": -314,
+        "fill": "#4A515B",
+        "caption": "40日目,シュヴァルツ",
+        "date": "May 27",
+        "counts": [
+          "52",
+          "10K",
+          "70.3K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S4",
+        "k": 0,
+        "top_ref_px": 0,
+        "fill": "#6E5054",
+        "caption": "39日目,スルト",
+        "date": "May 26",
+        "counts": [
+          "62",
+          "13K",
+          "83K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S5",
+        "k": 1,
+        "top_ref_px": 314,
+        "fill": "#909CA9",
+        "caption": "38日目,大鳳",
+        "date": "May 25",
+        "counts": [
+          "110",
+          "16.8K",
+          "128.6K"
+        ],
+        "liked": false
+      }
+    ],
+    "C3": [
+      {
+        "slot": "S0",
+        "k": 0,
+        "top_ref_px": 0,
+        "fill": "#625260",
+        "caption": "95日目,樋口円香",
+        "date": "Jul 21",
+        "counts": [
+          "69",
+          "16.3K",
+          "107.3K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S1",
+        "k": 1,
+        "top_ref_px": 314,
+        "fill": "#C3BBC7",
+        "caption": "94日目,芹沢あさひ",
+        "date": "Jul 20",
+        "counts": [
+          "60",
+          "20.5K",
+          "132.2K"
+        ],
+        "liked": true
+      },
+      {
+        "slot": "S2",
+        "k": 2,
+        "top_ref_px": 628,
+        "fill": "#B27A7B",
+        "caption": "93日目,ヴァンパイア",
+        "date": "Jul 19",
+        "counts": [
+          "51",
+          "20.1K",
+          "152.5K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S3",
+        "k": 3,
+        "top_ref_px": 942,
+        "fill": "#B2B8CA",
+        "caption": "92日目,Tell Your World",
+        "date": "Jul 18",
+        "counts": [
+          "64",
+          "21.6K",
+          "140.3K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S4",
+        "k": 4,
+        "top_ref_px": 1256,
+        "fill": "#7F8687",
+        "caption": "91日目,レーシングミク2022",
+        "date": "Jul 17",
+        "counts": [
+          "71",
+          "24.4K",
+          "165.6K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S5",
+        "k": 5,
+        "top_ref_px": 1570,
+        "fill": "#725D68",
+        "caption": "90日目,World is Mine",
+        "date": "Jul 16",
+        "counts": [
+          "74",
+          "21.5K",
+          "137.2K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S6",
+        "k": 6,
+        "top_ref_px": 1884,
+        "fill": "#7A8D93",
+        "caption": "89日目,炉心融解",
+        "date": "Jul 15",
+        "counts": [
+          "58",
+          "14.2K",
+          "96.5K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S7",
+        "k": 7,
+        "top_ref_px": 2198,
+        "fill": "#7A576D",
+        "caption": "88日目,藤切蛍子",
+        "date": "Jul 14",
+        "counts": [
+          "39",
+          "10.7K",
+          "62.7K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S8",
+        "k": 8,
+        "top_ref_px": 2512,
+        "fill": "#574951",
+        "caption": "87日目,セレスティア・ルーデンベルク",
+        "date": "Jul 13",
+        "counts": [
+          "63",
+          "10.7K",
+          "101.3K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S9",
+        "k": 9,
+        "top_ref_px": 2826,
+        "fill": "#4C3841",
+        "caption": "86日目,江ノ島盾子",
+        "date": "Jul 12",
+        "counts": [
+          "55",
+          "12.3K",
+          "83.1K"
+        ],
+        "liked": false
+      },
+      {
+        "slot": "S10",
+        "k": 10,
+        "top_ref_px": 3140,
+        "fill": "#4B3945",
+        "caption": "85日目,アナーキー・ストッキング",
+        "date": "Jul 11",
+        "counts": [
+          "0",
+          "0",
+          "0"
+        ],
+        "liked": false
+      }
+    ]
+  },
+  "overlay_typography": [
+    {
+      "word": "WHAT",
+      "layer": "OV_WHAT",
+      "start_frame": 26,
+      "start_time_s": 1.0416666666666667,
+      "size_px": 292.04,
+      "hScale_pct": 67.25,
+      "position_comp_px": [
+        300.44,
+        311.79
+      ],
+      "ref_ink_bbox": [
+        138,
+        381,
+        52,
+        139
+      ],
+      "gradient_keys": 112
+    },
+    {
+      "word": "KIND",
+      "layer": "OV_KIND",
+      "start_frame": 38,
+      "start_time_s": 1.5416666666666667,
+      "size_px": 296.0,
+      "hScale_pct": 68.0,
+      "position_comp_px": [
+        890.8,
+        315.0
+      ],
+      "ref_ink_bbox": [
+        402,
+        597,
+        52,
+        139
+      ],
+      "gradient_keys": 100
+    },
+    {
+      "word": "OF",
+      "layer": "OV_OF",
+      "start_frame": 43,
+      "start_time_s": 1.75,
+      "size_px": 303.842,
+      "hScale_pct": 56.754,
+      "position_comp_px": [
+        1388.33,
+        316.14
+      ],
+      "ref_ink_bbox": [
+        620,
+        717,
+        50,
+        141
+      ],
+      "gradient_keys": 95
+    },
+    {
+      "word": "SUPER",
+      "layer": "OV_SUPER",
+      "start_frame": 57,
+      "start_time_s": 2.3333333333333335,
+      "size_px": 303.842,
+      "hScale_pct": 64.833,
+      "position_comp_px": [
+        146.72,
+        531.14
+      ],
+      "ref_ink_bbox": [
+        68,
+        329,
+        146,
+        237
+      ],
+      "gradient_keys": 81
+    },
+    {
+      "word": "OPTIMIZED",
+      "layer": "OV_OPTIMIZED",
+      "start_frame": 69,
+      "start_time_s": 2.8333333333333335,
+      "size_px": 303.842,
+      "hScale_pct": 60.713,
+      "position_comp_px": [
+        785.4,
+        531.14
+      ],
+      "ref_ink_bbox": [
+        352,
+        785,
+        146,
+        237
+      ],
+      "gradient_keys": 69
+    },
+    {
+      "word": "WORKFLOW",
+      "layer": "OV_WORKFLOW",
+      "start_frame": 78,
+      "start_time_s": 3.2083333333333335,
+      "size_px": 301.99,
+      "hScale_pct": 64.11,
+      "position_comp_px": [
+        404.0,
+        750.43
+      ],
+      "ref_ink_bbox": [
+        184,
+        671,
+        244,
+        334
+      ],
+      "gradient_keys": 60
+    },
+    {
+      "word": "DID",
+      "layer": "OV_DID",
+      "start_frame": 89,
+      "start_time_s": 3.6666666666666665,
+      "size_px": 302.743,
+      "hScale_pct": 66.596,
+      "position_comp_px": [
+        341.93,
+        967.29
+      ],
+      "ref_ink_bbox": [
+        158,
+        297,
+        342,
+        429
+      ],
+      "gradient_keys": 49
+    },
+    {
+      "word": "HE",
+      "layer": "OV_HE",
+      "start_frame": 94,
+      "start_time_s": 3.875,
+      "size_px": 302.743,
+      "hScale_pct": 62.497,
+      "position_comp_px": [
+        707.02,
+        967.29
+      ],
+      "ref_ink_bbox": [
+        320,
+        419,
+        342,
+        429
+      ],
+      "gradient_keys": 44
+    },
+    {
+      "word": "HAVE?",
+      "layer": "OV_HAVE?",
+      "start_frame": 98,
+      "start_time_s": 4.041666666666667,
+      "size_px": 297.934,
+      "hScale_pct": 65.699,
+      "position_comp_px": [
+        976.41,
+        963.96
+      ],
+      "ref_ink_bbox": [
+        440,
+        699,
+        340,
+        429
+      ],
+      "gradient_keys": 40
+    }
+  ],
+  "animations": [
+    {
+      "name": "continuous-feed-scroll-3-columns",
+      "description": "Three nested comps FEED_C1/2/3 (full 1080 height) each contain one content null CNT_Cn keyed per frame (linear). Offset = screen y (ref px) of the k=0 slot image top; card image top = offset + 314*k (k negative for C2 slots above the fold). Frames 1..137.",
+      "offset_ref_px_by_frame_1based": {
+        "C1": [
+          -37,
+          -93.1,
+          -93.1,
+          -104.3,
+          -113.5,
+          -116.5,
+          -116.5,
+          -116.5,
+          -116.5,
+          -116.5,
+          -116.5,
+          -116.5,
+          -116.5,
+          -116.5,
+          -116.5,
+          -116.5,
+          -134.5,
+          -218.5,
+          -218.5,
+          -278.2,
+          -391.5,
+          -445.4,
+          -445.4,
+          -452.3,
+          -458.5,
+          -458.5,
+          -458.5,
+          -458.5,
+          -458.5,
+          -458.5,
+          -458.5,
+          -458.5,
+          -458.5,
+          -473.3,
+          -669.8,
+          -669.8,
+          -669.8,
+          -709.5,
+          -709.5,
+          -709.5,
+          -744.6,
+          -751.8,
+          -751.8,
+          -751.8,
+          -751.8,
+          -751.8,
+          -751.8,
+          -751.8,
+          -751.8,
+          -751.8,
+          -751.8,
+          -751.8,
+          -751.8,
+          -753.8,
+          -753.8,
+          -769.6,
+          -852.6,
+          -958.3,
+          -958.3,
+          -999.8,
+          -1024.7,
+          -1044.7,
+          -1044.7,
+          -1045,
+          -1045,
+          -1045,
+          -1045,
+          -1045,
+          -1045,
+          -1045,
+          -1045,
+          -1045,
+          -1045,
+          -1045,
+          -1056.83,
+          -1089.98,
+          -1142.94,
+          -1253.39,
+          -1291.09,
+          -1313.58,
+          -1325.67,
+          -1337.8,
+          -1337.8,
+          -1338.13,
+          -1338.13,
+          -1338.13,
+          -1338.13,
+          -1338.13,
+          -1338.13,
+          -1338.13,
+          -1338.13,
+          -1338.13,
+          -1338.13,
+          -1355.67,
+          -1355.67,
+          -1388.48,
+          -1497.48,
+          -1613.23,
+          -1613.23,
+          -1647.94,
+          -1674.06,
+          -1677.26,
+          -1680.19,
+          -1680.19,
+          -1680.19,
+          -1680.19,
+          -1680.19,
+          -1680.19,
+          -1680.19,
+          -1680.19,
+          -1680.19,
+          -1680.19,
+          -1680.19,
+          -1712.46,
+          -1760.86,
+          -2049.21,
+          -2049.21,
+          -2063.96,
+          -2063.96,
+          -2063.96,
+          -2069.12,
+          -2071.07,
+          -2071.07,
+          -2071.07,
+          -2071.08,
+          -2071.08,
+          -2071.08,
+          -2071.08,
+          -2071.08,
+          -2071.08,
+          -2071.08,
+          -2071.08,
+          -2071.08,
+          -2078.26,
+          -2288.18,
+          -2288.18,
+          -2330.62
+        ],
+        "C2": [
+          40,
+          40,
+          40,
+          78.1,
+          354.2,
+          354.2,
+          354.2,
+          354.2,
+          354.2,
+          354.2,
+          354.2,
+          357.2,
+          366.4,
+          380.5,
+          412.4,
+          461.6,
+          585.7,
+          628.4,
+          646.4,
+          647.4,
+          647.4,
+          647.4,
+          647.4,
+          647.4,
+          647.4,
+          647.4,
+          647.4,
+          647.4,
+          647.4,
+          647.4,
+          647.8,
+          650.3,
+          674.5,
+          710.3,
+          763.5,
+          763.5,
+          956.6,
+          984.5,
+          989.5,
+          989.5,
+          989.5,
+          989.5,
+          989.5,
+          989.5,
+          989.5,
+          989.5,
+          989.5,
+          989.5,
+          989.5,
+          989.5,
+          992.5,
+          992.5,
+          997.4,
+          997.4,
+          997.4,
+          1227.4,
+          1320.7,
+          1331.5,
+          1331.5,
+          1331.5,
+          1331.5,
+          1331.5,
+          1331.5,
+          1331.5,
+          1331.5,
+          1331.5,
+          1331.5,
+          1331.9,
+          1336.98,
+          1346.95,
+          1366.97,
+          1402.96,
+          1522.65,
+          1579.97,
+          1614.03,
+          1623.89,
+          1623.89,
+          1623.89,
+          1623.89,
+          1623.89,
+          1623.89,
+          1623.89,
+          1623.89,
+          1623.89,
+          1626.79,
+          1629.84,
+          1640,
+          1668.02,
+          1784,
+          1850.68,
+          1896.95,
+          1916.03,
+          1916.98,
+          1916.98,
+          1916.98,
+          1916.98,
+          1916.98,
+          1916.98,
+          1916.98,
+          1916.98,
+          1916.98,
+          1916.98,
+          1916.98,
+          1916.98,
+          1925.98,
+          1925.98,
+          1976.91,
+          1976.91,
+          1976.91,
+          2032.97,
+          2032.97,
+          2240.97,
+          2240.97,
+          2240.97,
+          2240.97,
+          2240.97,
+          2240.97,
+          2240.97,
+          2240.97,
+          2240.97,
+          2244.03,
+          2247.34,
+          2255.31,
+          2255.31,
+          2346,
+          2414.95,
+          2481.97,
+          2559.03,
+          2584,
+          2584,
+          2584,
+          2584,
+          2584,
+          2584,
+          2584,
+          2584,
+          2584
+        ],
+        "C3": [
+          -140,
+          -140,
+          -207.47,
+          -271.48,
+          -325.39,
+          -360.2,
+          -375.3,
+          -383,
+          -382.9,
+          -382.9,
+          -382.9,
+          -382.9,
+          -382.9,
+          -382.9,
+          -382.9,
+          -382.9,
+          -382.9,
+          -386.2,
+          -403.3,
+          -673.2,
+          -673.2,
+          -673.2,
+          -704.4,
+          -704.4,
+          -717.5,
+          -721.8,
+          -724.2,
+          -724.6,
+          -724.6,
+          -724.6,
+          -724.6,
+          -724.6,
+          -724.6,
+          -724.6,
+          -724.6,
+          -724.6,
+          -726.5,
+          -748.9,
+          -800.8,
+          -955.8,
+          -1024.8,
+          -1077,
+          -1104.3,
+          -1115.1,
+          -1115.5,
+          -1115.5,
+          -1115.5,
+          -1115.5,
+          -1115.5,
+          -1115.5,
+          -1115.5,
+          -1115.5,
+          -1120.7,
+          -1357.7,
+          -1357.7,
+          -1409.6,
+          -1409.6,
+          -1409.6,
+          -1439.8,
+          -1456.8,
+          -1457.2,
+          -1457.2,
+          -1457.2,
+          -1457.2,
+          -1457.2,
+          -1457.2,
+          -1457.2,
+          -1457.2,
+          -1457.19,
+          -1457.19,
+          -1461.55,
+          -1543.96,
+          -1613.41,
+          -1676.47,
+          -1719.46,
+          -1747.3,
+          -1749.71,
+          -1750.05,
+          -1750.05,
+          -1750.05,
+          -1750.05,
+          -1750.05,
+          -1750.05,
+          -1750.05,
+          -1750.05,
+          -1759.18,
+          -1792.02,
+          -1917.22,
+          -1917.22,
+          -1981.79,
+          -2034.73,
+          -2084.06,
+          -2088.99,
+          -2091.29,
+          -2091.64,
+          -2091.64,
+          -2091.64,
+          -2091.64,
+          -2091.64,
+          -2091.64,
+          -2091.64,
+          -2092.93,
+          -2109.54,
+          -2208.95,
+          -2275.74,
+          -2275.74,
+          -2336.62,
+          -2416.68,
+          -2426.77,
+          -2430.71,
+          -2433.13,
+          -2433.48,
+          -2433.48,
+          -2433.48,
+          -2433.48,
+          -2433.48,
+          -2592.76,
+          -2592.76,
+          -2592.76,
+          -2664.99,
+          -2664.99,
+          -2728.98,
+          -2728.98,
+          -2778.96,
+          -2820.53,
+          -2820.53,
+          -2824.41,
+          -2824.41,
+          -2824.41,
+          -2824.41,
+          -2824.41,
+          -2824.41,
+          -2824.41,
+          -2824.41,
+          -2824.41,
+          -2826.36,
+          -2906.45
+        ]
+      }
+    },
+    {
+      "name": "overlay-words-gradient-shimmer",
+      "description": "Overlay words appear cumulatively with hard cuts (layer in-points, static positions, no easing). Each word's Gradient Overlay layer style colours are keyframed every visible frame with 3 stops sampled from the reference (left third / middle / right third of the word ink): violet ~#9F01FE (R~159) <-> pink ~#FF0CFD (R~250), B~252, G~5-12.",
+      "words": [
+        {
+          "layer": "OV_WHAT",
+          "word": "WHAT",
+          "in_point_frame": 26
+        },
+        {
+          "layer": "OV_KIND",
+          "word": "KIND",
+          "in_point_frame": 38
+        },
+        {
+          "layer": "OV_OF",
+          "word": "OF",
+          "in_point_frame": 43
+        },
+        {
+          "layer": "OV_SUPER",
+          "word": "SUPER",
+          "in_point_frame": 57
+        },
+        {
+          "layer": "OV_OPTIMIZED",
+          "word": "OPTIMIZED",
+          "in_point_frame": 69
+        },
+        {
+          "layer": "OV_WORKFLOW",
+          "word": "WORKFLOW",
+          "in_point_frame": 78
+        },
+        {
+          "layer": "OV_DID",
+          "word": "DID",
+          "in_point_frame": 89
+        },
+        {
+          "layer": "OV_HE",
+          "word": "HE",
+          "in_point_frame": 94
+        },
+        {
+          "layer": "OV_HAVE?",
+          "word": "HAVE?",
+          "in_point_frame": 98
+        }
+      ],
+      "layer_style_path": "layerStyles/gradientOverlay/colors"
+    }
+  ],
+  "placeholder_slots": [
+    {
+      "names": "PLACEHOLDER_FEED_C{1,2,3}_{slot}",
+      "role": "X-feed post artwork (rounded rect r10, 189x250 ref px)",
+      "swap": "replace rounded-rect shape with artwork/screenshot (flat sampled average colour fill used here)"
+    },
+    {
+      "names": "AVATAR_C{n}_{slot} + AVATAR_FG_C{n}_{slot}",
+      "role": "white avatar circle d=24 ref px + dark inner dot",
+      "swap": "replace with real avatar"
+    }
+  ],
+  "assumptions": [
+    "Scene-005.mp4 and Scene-006.mp4 are ONE continuous 137-frame animation (same feed wall, same kinetic overlay); merged here as scene-005-006 (replaces the earlier separate scene-005 asset).",
+    "Overlay fill is modelled as a linear Gradient Overlay per word with 3 keyframed RGB stops (left/mid/right thirds); the reference also has per-letter vertical variation that a linear gradient does not reproduce exactly.",
+    "Cards that are only partially visible or hidden use transcribed or plausible metadata: C2 -9 (48日目 sliver only), C2 -8 counts (mostly occluded by overlay), C3 9 reply count, C1 7 heart count ~158.4K (mostly occluded), C3 10 action row never visible.",
+    "Image areas are flat average-colour placeholders by requirement; fills are means of the artwork area over visible un-occluded rows across frames.",
+    "Action icon glyphs ○ ↻ ♡/♥ ↗ are DejaVu Sans approximations of X icons; liked C3 94日目 uses filled ♥ #FA317D + pink count.",
+    "Scroll offsets for frames 69-137 are measured from Scene-006 (stitched column edge tracking with C2 correction); frames 1-68 reuse the verified scene-005 tables.",
+    "QA: 137/137 frames rendered; overlay word presence/timing matches reference in all frames; ink bboxes of all 9 words within ~1 ref px of reference; card/header alignment visually verified on frames 1, 30, 58, 69, 78, 89, 98, 105, 121, 137."
+  ],
+  "files": {
+    "psd": "scene-005-006.psd",
+    "ecproj": "scene-005-006.ecproj",
+    "jsx": "animate-005-006.jsx",
+    "builder": "scripts/build_scene_005_006.py",
+    "previews": [
+      "preview_f00.png",
+      "preview_f09.png",
+      "preview_f25.png",
+      "preview_f37.png",
+      "preview_f42.png",
+      "preview_f56.png",
+      "preview_f67.png",
+      "preview_f68.png",
+      "preview_f77.png",
+      "preview_f88.png",
+      "preview_f97.png",
+      "preview_f136.png"
+    ]
+  }
+}

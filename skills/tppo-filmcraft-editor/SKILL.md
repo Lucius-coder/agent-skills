@@ -151,7 +151,7 @@ Reusable **`.psd` → EffectCraft `.ecproj`** animations reverse-engineered **fr
   - `animate-NNN.jsx` — reproducible ExtendScript keyframe builder
   - `preview_fNN.png` — rendered QA frames (960 px max side)
   - `meta.json` — layout/timing/placeholder slots/assumptions; `SPEC.md` — detailed spec for complex scenes
-- **Builder Scripts:** `scripts/build_scene_animations.py` (scene-001), `scripts/build_scene_002.py` … `scripts/build_scene_005.py` (one per completed scene; each rebuilds its `.psd`, `.ecproj` and `.jsx` deterministically)
+- **Builder Scripts:** `scripts/build_scene_animations.py` (scene-001), `scripts/build_scene_002.py` … `scripts/build_scene_005_006.py` (one per completed scene; each rebuilds its `.psd`, `.ecproj` and `.jsx` deterministically; scene-005 and scene-006 are one combined asset `scene-005-006`)
 
 ---
 
