@@ -1,0 +1,210 @@
+{
+  "scene": "Scene-007-008-009",
+  "source_clip": "Copying other’s art to learn their secrets ｜ Mogoon (モ誰) Artist Study [FgqpVKzuiXM]-Scene-007.mp4 + -Scene-008.mp4 + -Scene-009.mp4 (one continuous animation)",
+  "source_frames": "frames 1-20 = Scene-007 f1-20 (cards A,B); frames 21-40 = Scene-008 f1-20 (cards C,D); frames 41-86 = Scene-009 f1-46 (card E)",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_s": 3.5833333333333335,
+  "frames": 86,
+  "tooling": {
+    "analysis": "ffmpeg + ImageMagick + python3 stdlib pixel analysis",
+    "design_psd": "photocraft-cli (scene-007-008-009.psd: frame-1 visible placeholder only)",
+    "animation": "effectcraft-cli (.ecproj fully native; scripts/build_scene_007_008_009.py reproducible)"
+  },
+  "colors": {
+    "background": "#FFFFFF",
+    "card_border": "#FFFFFF (4 ref px white frame)",
+    "subtitle_fill": "#FCFC94",
+    "subtitle_outline": "#000000",
+    "placeholder_avg_fills": {
+      "A": "#D6BDC4",
+      "B": "#8E787E",
+      "C": "#A2AEB0",
+      "D": "#B68D8E",
+      "E": "#B19BB1"
+    }
+  },
+  "layout_ref_px": {
+    "illustration_rect": {
+      "x": 4,
+      "y": 4,
+      "w": 846,
+      "h": 472
+    },
+    "comp_rect": {
+      "x": 8.99,
+      "y": 9.0,
+      "w": 1902.01,
+      "h": 1062.0
+    }
+  },
+  "structure": {
+    "main_comp": "scene-007-008-009",
+    "nested_comps": [
+      "CARD_A",
+      "CARD_B",
+      "CARD_C",
+      "CARD_D",
+      "CARD_E"
+    ],
+    "nested_layers": [
+      "BG_PAGE_* white solid",
+      "PLACEHOLDER_CARD_* swappable full-bleed rect"
+    ],
+    "subtitle_layers": [
+      "SUB_1",
+      "SUB_2"
+    ]
+  },
+  "timeline": [
+    {
+      "card": "A",
+      "layer": "CARD_A",
+      "frames": "1-10",
+      "source": "Scene-007 f1-10",
+      "placeholder": "PLACEHOLDER_CARD_A",
+      "fill": "#D6BDC4",
+      "blur_ref_px": "3.25, 1.40, 0 (local f0,f1,f2)",
+      "after": "static"
+    },
+    {
+      "card": "B",
+      "layer": "CARD_B",
+      "frames": "11-20",
+      "source": "Scene-007 f11-20",
+      "placeholder": "PLACEHOLDER_CARD_B",
+      "fill": "#8E787E",
+      "blur_ref_px": "2.75, 1.00, 0",
+      "after": "static"
+    },
+    {
+      "card": "C",
+      "layer": "CARD_C",
+      "frames": "21-30",
+      "source": "Scene-008 f1-10",
+      "placeholder": "PLACEHOLDER_CARD_C",
+      "fill": "#A2AEB0",
+      "blur_ref_px": "3.25, 1.40, 0",
+      "after": "static"
+    },
+    {
+      "card": "D",
+      "layer": "CARD_D",
+      "frames": "31-40",
+      "source": "Scene-008 f11-20",
+      "placeholder": "PLACEHOLDER_CARD_D",
+      "fill": "#B68D8E",
+      "blur_ref_px": "2.75, 1.20, 0",
+      "after": "static"
+    },
+    {
+      "card": "E",
+      "layer": "CARD_E",
+      "frames": "41-86",
+      "source": "Scene-009 f1-46",
+      "placeholder": "PLACEHOLDER_CARD_E",
+      "fill": "#B19BB1",
+      "blur_ref_px": "2.75, 1.20, 0",
+      "after": "slow linear Ken-Burns zoom-in"
+    },
+    {
+      "subtitle": "SUB_1",
+      "text": "So in order to figure that out,",
+      "layer": "SUB_1",
+      "frames": "38-72",
+      "font": "AllRoundGothic-Demi",
+      "size_px": 35.0,
+      "hScale_pct": 100.0,
+      "fill": "#FCFC94",
+      "stroke": "#000000 2.8 px",
+      "position_comp": [
+        702.0,
+        1007.0
+      ],
+      "justify": "left",
+      "cut": "hard cut in/out (layer in/out points)"
+    },
+    {
+      "subtitle": "SUB_2",
+      "text": "I've watched over 15 hrs of Mogoon's online course on Coloso",
+      "layer": "SUB_2",
+      "frames": "73-86",
+      "font": "AllRoundGothic-Demi",
+      "size_px": 40.7,
+      "hScale_pct": 90.0,
+      "fill": "#FCFC94",
+      "stroke": "#000000 2.8 px",
+      "position_comp": [
+        407.3,
+        1006.9
+      ],
+      "justify": "left",
+      "cut": "hard cut in/out (layer in/out points)"
+    }
+  ],
+  "zoom": {
+    "layer": "CARD_E",
+    "formula": "scale(k) = 1 + 0.000402*(k-3), k = 0-based frame within Scene-009 (frames 41-86 of combined)",
+    "keys": {
+      "frame41_pct": 99.8794,
+      "frame86_pct": 101.6884,
+      "frame87_pct": 101.7286
+    },
+    "zoom_center_ref": [
+      427,
+      558
+    ],
+    "zoom_center_comp": [
+      960.0,
+      1255.5
+    ],
+    "anchor": "(960.0,1255.5) via ADBE Anchor Point + Position on CARD_E",
+    "captions_zoom": false
+  },
+  "assumptions": [
+    "Reference artwork is replaced by one swappable fill placeholder per card (PLACEHOLDER_CARD_A..E)",
+    "Subtitle font is the bundled rounded geometric AllRoundGothic-Demi approximating the reference's rounded caption face; per-caption size/hScale calibrated to reference ink bbox",
+    "Zoom is linear per frame (measured 0.0402% / frame) around ref (427,558)"
+  ],
+  "files": [
+    "scene-007-008-009.psd",
+    "scene-007-008-009.ecproj",
+    "animate-007-008-009.jsx",
+    "meta.json",
+    "SPEC.md",
+    "preview_f*.png"
+  ],
+  "qa": {
+    "frames_rendered": "86",
+    "preview_frames": [
+      "00",
+      "01",
+      "02",
+      "09",
+      "10",
+      "11",
+      "19",
+      "20",
+      "21",
+      "29",
+      "30",
+      "31",
+      "36",
+      "37",
+      "40",
+      "41",
+      "45",
+      "60",
+      "71",
+      "72",
+      "85"
+    ],
+    "caption_bbox_check": {
+      "SUB_1": "512x37 at comp (701,977) vs target 510.7 wide at x701.45, y978.8-1012.5",
+      "SUB_2": "1095x43 at comp (408,975) vs target 1090.4 wide at x406.9, y976.5-1019.3"
+    }
+  }
+}

@@ -1,0 +1,517 @@
+{
+  "scene": "Scene-010-011",
+  "source_clip": "...-Scene-010.mp4 (ending f107-109) + ...-Scene-011.mp4 (f1-107) = ONE continuous fade animation",
+  "source_frames": "combined F1-3 = Scene-010 f107-109 (1-based); F4-110 = Scene-011 f1-107 (0-based comp frame = F-1)",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_s": 4.583333333333333,
+  "frames": 110,
+  "tooling": {
+    "analysis": "reference-video-recreation analyze.sh + OpenCV/numpy pixel analysis (crossfade least-squares, ghost ratio, ink-box measurement, ECC zoom tracking)",
+    "design_psd": "photocraft-cli (scene-010-011.psd: 7 pill outlines)",
+    "animation": "effectcraft-cli (.ecproj native; scripts/build_scene_010_011.py reproducible, auto-calibrated text metrics)"
+  },
+  "colors": {
+    "background": "#000000",
+    "label_fill": "#B400FC",
+    "pill_outline": "#5B2871",
+    "connectors": "#8C28BE",
+    "chrome_caption": "#8A20C8",
+    "app_mock": {
+      "workspace": "#272727",
+      "dark_gap": "#111111",
+      "course_panel": "#262626",
+      "layers_pane": "#535054",
+      "scrollbar": "#6D6A6E",
+      "orange_strip": "#8E6140",
+      "red_markers": "#8C4C52",
+      "highlight_row": "#696969",
+      "artwork_placeholder_avg": "#70696C",
+      "text": "#F2F2F2",
+      "text_dim": "#9A9A9A",
+      "timeline": "#4A4A4A"
+    }
+  },
+  "measured_fade": {
+    "app_opacity_F1_F10": {
+      "1": 0.953,
+      "2": 0.905,
+      "3": 0.855,
+      "4": 0.776,
+      "5": 0.736,
+      "6": 0.664,
+      "7": 0.577,
+      "8": 0.482,
+      "9": 0.349,
+      "10": 0.0465
+    },
+    "app_ghost_opacity_after_F10": 0.0465,
+    "diagram_opacity_F1_F10": {
+      "1": 0.31,
+      "2": 0.51,
+      "3": 0.57,
+      "4": 0.82,
+      "5": 0.86,
+      "6": 0.89,
+      "7": 0.94,
+      "8": 0.97,
+      "9": 1.0,
+      "10": 1.0
+    },
+    "app_scale_pct_F1_F10": "100.016 + 0.028*(F-1)  (slow zoom tail of Scene-010, measured by ECC affine)",
+    "ps_ui_gaussian_blurriness": 9.0
+  },
+  "layout_ref_px_854x480": {
+    "app_screen": {
+      "workspace": [
+        0,
+        0,
+        854,
+        480
+      ],
+      "artwork_placeholder": [
+        0,
+        0,
+        190,
+        458
+      ],
+      "ps_ui_pane": [
+        296,
+        0,
+        256,
+        480
+      ],
+      "ps_ui_scrollbar": [
+        544,
+        0,
+        8,
+        480
+      ],
+      "dark_gap": [
+        552,
+        0,
+        20,
+        480
+      ],
+      "right_band": [
+        828,
+        0,
+        26,
+        480
+      ],
+      "course_panel_1": [
+        571,
+        0,
+        255,
+        327
+      ],
+      "course_panel_2": [
+        571,
+        338,
+        255,
+        142
+      ],
+      "highlight_row": [
+        347,
+        226,
+        197,
+        26
+      ],
+      "orange_strip": [
+        333,
+        4,
+        15,
+        476
+      ],
+      "red_markers": [
+        [
+          333,
+          286,
+          15,
+          38
+        ],
+        [
+          333,
+          346,
+          15,
+          30
+        ],
+        [
+          333,
+          408,
+          15,
+          72
+        ]
+      ],
+      "thumbnails": "17 rows x 34 ref px wide at x=364 (PS_THUMBS in builder)",
+      "timeline_lines": [
+        [
+          601,
+          3,
+          1,
+          322
+        ],
+        [
+          601,
+          374,
+          1,
+          106
+        ]
+      ],
+      "icons": {
+        "check": [
+          596.6,
+          47.2,
+          605.5,
+          54.4
+        ],
+        "play_rows_y": [
+          89,
+          137,
+          187,
+          235,
+          285,
+          422,
+          464
+        ],
+        "badge": {
+          "center": [
+            595,
+            366
+          ],
+          "r": 6,
+          "text": "5"
+        },
+        "caret": [
+          799.6,
+          366.2,
+          804.8,
+          370.4
+        ],
+        "cursor": [
+          810,
+          349.3,
+          818.2,
+          362
+        ]
+      }
+    },
+    "course_text_lines": {
+      "note": "ink boxes (x0,x1,y0,y1 ref px) measured from Scene-010 f106; auto-calibrated in builder",
+      "heading": "Fundamentals 3: Light and Color @ (614,756, bottom 7, clipped)",
+      "rows": [
+        "1 / 6 @ (615,632,17,25)",
+        "12.Light and Color 1: Light @ (625,739,40,54)  +  51:17 @ (777,802,40,48)",
+        "13.Light and Color 2: Diffused @ (626,754,76,91) / Reflection 1 @ (625,676,94,102)  +  1:34:43 @ (770,803,83,91)",
+        "14.Light and Color 3: Diffused @ (626,754,126,141) / Reflection 2 @ (625,676,143,151)  +  1:31:32 @ (770,803,134,141)",
+        "15.Light and Color 4: Specular @ (626,758,176,190) / Reflection and Refraction @ (625,736,193,201)  +  1:20:21 @ (770,803,185,192)",
+        "16.Light and Color 5: @ (626,715,226,239) / Combining Colors @ (625,704,242,252)  +  1:18:33 @ (770,803,235,242)",
+        "17.Light and Color 6: @ (626,715,275,289) / Expressive Colors @ (626,702,292,301)  +  1:27:49 @ (771,803,285,292)",
+        "Section 05. Why Do We Draw This Way? @ (615,788,360,373)",
+        "Fundamentals 4: Integral Thinking @ (615,767,376,389)",
+        "0 @ (614,621,394,402)  / 2 @ (623,633,396,401)",
+        "18.Mixing it Up @ (626,689,422,433)  +  1:14:10 @ (772,805,427,435)",
+        "19.Adding the Finishing @ (626,729,456,469) / Touches @ (626,663, top 472, clipped)  +  1:03:46 @ (772,804,469,478)"
+      ]
+    }
+  },
+  "diagram": {
+    "pills_ref_px": {
+      "PILL_1": [
+        315,
+        43,
+        478,
+        97
+      ],
+      "PILL_2": [
+        487.5,
+        107.5,
+        710,
+        164
+      ],
+      "PILL_3": [
+        534,
+        227.5,
+        790,
+        278
+      ],
+      "PILL_4": [
+        478.5,
+        336.5,
+        660,
+        390
+      ],
+      "PILL_5": [
+        235,
+        342.5,
+        427.5,
+        437.5
+      ],
+      "PILL_6": [
+        61.5,
+        268.5,
+        253.5,
+        321.5
+      ],
+      "PILL_7": [
+        90,
+        107.5,
+        309,
+        206.5
+      ]
+    },
+    "label_line_ink_boxes_ref_px": {
+      "LBL_1": [
+        "1. Line Art",
+        332,
+        459,
+        56,
+        83
+      ],
+      "LBL_2": [
+        "2. Base Color",
+        509,
+        689,
+        120,
+        151
+      ],
+      "LBL_3": [
+        "3. Background",
+        557,
+        759,
+        238,
+        272
+      ],
+      "LBL_4": [
+        "4. Texture",
+        499,
+        632,
+        348,
+        379
+      ],
+      "LBL_5A": [
+        "5. Light &",
+        270,
+        393,
+        359,
+        396
+      ],
+      "LBL_5B": [
+        "Shadows",
+        266,
+        397,
+        398,
+        423
+      ],
+      "LBL_6": [
+        "6. Refining",
+        82,
+        229,
+        278,
+        313
+      ],
+      "LBL_7A": [
+        "7. Finishing",
+        126,
+        278,
+        125,
+        163
+      ],
+      "LBL_7B": [
+        "Touches",
+        128,
+        278,
+        164,
+        189
+      ]
+    },
+    "label_typography": "AllRoundGothic-Bold, hScale + same-colour stroke auto-solved per line to match the reference ink box and ink area (stroke 8 comp px for all lines)",
+    "connectors_quadratic_beziers_ref_px": {
+      "CONN_1": [
+        [
+          480,
+          74.5
+        ],
+        [
+          531,
+          78
+        ],
+        [
+          577,
+          108
+        ]
+      ],
+      "CONN_2": [
+        [
+          638,
+          165
+        ],
+        [
+          664,
+          190
+        ],
+        [
+          674,
+          228
+        ]
+      ],
+      "CONN_3": [
+        [
+          654,
+          281
+        ],
+        [
+          640,
+          310
+        ],
+        [
+          609,
+          336
+        ]
+      ],
+      "CONN_4": [
+        [
+          478,
+          384
+        ],
+        [
+          455,
+          391
+        ],
+        [
+          427,
+          390
+        ]
+      ],
+      "CONN_5": [
+        [
+          237,
+          375
+        ],
+        [
+          222,
+          362
+        ],
+        [
+          204,
+          346
+        ]
+      ]
+    },
+    "connector_width_ref_px": 1.25,
+    "chrome_captions": {
+      "CHROME_TL": [
+        "Artist Study: Mogoon (モ誰)",
+        79.0,
+        74.4
+      ],
+      "CHROME_BL": [
+        "Illustration Copy Practice",
+        59.6,
+        1021.6
+      ],
+      "CHROME_BR": [
+        "Mogoon's Workshop",
+        1707.9,
+        1021.6
+      ],
+      "bullet_ref": [
+        28,
+        27,
+        3.5,
+        3.5
+      ]
+    }
+  },
+  "structure": {
+    "main_comp": "scene-010-011",
+    "nested_comps": [
+      "APP_SCREEN",
+      "PS_UI (inside APP_SCREEN, gaussian blur 9.0)"
+    ],
+    "placeholder_layers": [
+      "PLACEHOLDER_APP_ARTWORK (swappable artwork canvas, ref 0,0,190,458)"
+    ],
+    "diagram_layers": [
+      "PILL_1..7",
+      "LBL_1..4, LBL_5A, LBL_5B, LBL_6, LBL_7A, LBL_7B",
+      "CONN_1..5",
+      "CHROME_BULLET",
+      "CHROME_TL",
+      "CHROME_BL",
+      "CHROME_BR"
+    ],
+    "app_layers": [
+      "BG_WORKSPACE",
+      "APP_GAP",
+      "APP_BAND_R",
+      "PANE_COURSE1",
+      "PANE_COURSE2",
+      "PLACEHOLDER_APP_ARTWORK",
+      "PS_UI",
+      "CPT_LINE1/2",
+      "ICON_*",
+      "BADGE_*",
+      "T_* / D_* course text"
+    ]
+  },
+  "assumptions": [
+    "Artwork canvas replaced by a clean swappable PLACEHOLDER_APP_ARTWORK rect filled with the sampled average colour #70696C (0 baked artwork).",
+    "The Coloso course-page UI text is rebuilt with AllRoundGothic (project typography rule) horizontally squeezed (hScale from measured ink boxes) to match the reference's condensed UI face.",
+    "The diagram label typeface in the reference is a very heavy condensed grotesk; recreated with AllRoundGothic-Bold + 8 comp px same-colour stroke, auto-solved to the reference ink box and area (9390 ref purple px difference vs reference ~0.5%).",
+    "The app screen never fades fully to black: a constant 4.65% ghost remains behind the diagram until the end of Scene-011 (measured in clean regions across all final frames).",
+    "PS_UI (Photoshop tools/layers panels) is blurred (gaussian 9.0) to match the reference's soft, slightly out-of-focus side panels; thumbnails are generic placeholder tones.",
+    "Combined frame mapping starts one frame later than the previous revision: F1 = Scene-010 f107 (the true fade start; f106 still has no diagram pixels)."
+  ],
+  "qa": {
+    "tool": "reference-video-recreation analyze.sh + qa.sh (render 854x480 vs reference frames)",
+    "rmse_by_frame": {
+      "F1": 0.1367,
+      "F2": 0.1332,
+      "F3": 0.127,
+      "F4": 0.1257,
+      "F5": 0.1213,
+      "F6": 0.1173,
+      "F7": 0.1124,
+      "F8": 0.1091,
+      "F9": 0.1073,
+      "F10": 0.1124,
+      "F40": 0.1145,
+      "F110": 0.1148
+    },
+    "text_ink_bbox_max_error_px_ref": 2,
+    "label_ink_area_match": {
+      "LBL1": "2265 vs 2159",
+      "LBL2": "3820 vs 3584",
+      "LBL3": "4076 vs 4164",
+      "LBL4": "2740 vs 2599",
+      "LBL5": "4947 vs 5381",
+      "LBL6": "3084 vs 3306",
+      "LBL7": "5889 vs 5873"
+    }
+  },
+  "files": {
+    "psd": "scene-010-011.psd",
+    "ecproj": "scene-010-011.ecproj",
+    "jsx": "animate-010-011.jsx",
+    "builder": "scripts/build_scene_010_011.py",
+    "previews": [
+      "preview_f00.png",
+      "preview_f01.png",
+      "preview_f02.png",
+      "preview_f03.png",
+      "preview_f04.png",
+      "preview_f05.png",
+      "preview_f06.png",
+      "preview_f07.png",
+      "preview_f08.png",
+      "preview_f09.png",
+      "preview_f39.png",
+      "preview_f74.png",
+      "preview_f109.png"
+    ]
+  }
+}
