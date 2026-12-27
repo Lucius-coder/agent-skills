@@ -1,0 +1,86 @@
+{
+  "scene": "Scene-017",
+  "source_clip": "...-Scene-017.mp4",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_s": 4.208333333333333,
+  "frames": 101,
+  "tooling": {
+    "analysis": "OpenCV pixel analysis",
+    "animation": "effectcraft-cli (scripts/build_scene_017.py)"
+  },
+  "colors": {
+    "bar": "#000000",
+    "caption": "#9A2FD0",
+    "video_placeholder_avg": "#535353"
+  },
+  "layout_ref_px_854x480": {
+    "placeholder_video": [
+      0,
+      0,
+      854,
+      461
+    ],
+    "bottom_bar": [
+      0,
+      461,
+      854,
+      19
+    ],
+    "captions": {
+      "left": [
+        "0% completed",
+        [
+          10,
+          61,
+          466,
+          475
+        ]
+      ],
+      "center": [
+        "1. Sketch",
+        [
+          410,
+          443,
+          466,
+          473
+        ]
+      ],
+      "right": [
+        "(Recreating line art)",
+        [
+          770,
+          843,
+          466,
+          475
+        ]
+      ]
+    }
+  },
+  "animations": [],
+  "assumptions": [
+    "Per the user's note the scene is b-roll (Photoshop screen recording) with a DESIGN at the bottom: full-frame swappable PLACEHOLDER_VIDEO (avg #535353) + black bottom bar (y 461..480) with three static purple captions."
+  ],
+  "qa": {
+    "rmse_by_frame": {
+      "f1": 0.2708,
+      "f51": 0.2775,
+      "f101": 0.2767
+    },
+    "note": "residual dominated by placeholder vs b-roll content."
+  },
+  "files": {
+    "ecproj": "scene-017.ecproj",
+    "builder": "scripts/build_scene_017.py",
+    "meta": "meta.json",
+    "spec": "SPEC.md",
+    "previews": [
+      "preview_f00.png",
+      "preview_f50.png",
+      "preview_f100.png"
+    ]
+  }
+}
