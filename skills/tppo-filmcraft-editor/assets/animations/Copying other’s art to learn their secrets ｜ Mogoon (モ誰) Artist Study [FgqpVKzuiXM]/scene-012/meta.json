@@ -1,0 +1,133 @@
+{
+  "scene": "Scene-012",
+  "source_clip": "...-Scene-012.mp4",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_s": 5.083333333333333,
+  "frames": 122,
+  "tooling": {
+    "analysis": "reference-video-recreation analyze.sh + OpenCV pixel analysis",
+    "animation": "effectcraft-cli (.ecproj native; scripts/build_scene_012.py reproducible, auto-calibrated text)"
+  },
+  "colors": {
+    "background": "#000000",
+    "chrome_caption": "#8A20C8",
+    "subtitle_fill": "#FCFC94",
+    "subtitle_stroke": "#000000",
+    "video_placeholder_avg": "#644266"
+  },
+  "layout_ref_px_854x480": {
+    "video_placeholder": [
+      316,
+      8,
+      221,
+      462
+    ],
+    "chrome_tl": {
+      "text": "Artist Study: Mogoon (モ誰)",
+      "ink": [
+        36,
+        127,
+        26,
+        34
+      ],
+      "bullet": [
+        28,
+        28,
+        4,
+        4
+      ]
+    },
+    "chrome_bl": {
+      "text": "Illustration Copy Practice",
+      "ink": [
+        27,
+        111,
+        448,
+        455
+      ]
+    },
+    "chrome_br": {
+      "text": "12日目, 蕾電将軍 (Raiden Shogun)",
+      "ink": [
+        720,
+        827,
+        448,
+        455
+      ]
+    },
+    "subtitle": {
+      "text": "Along the video, I'll be showing you what I've learned from this study",
+      "ink": [
+        158,
+        694,
+        435,
+        452
+      ],
+      "on_frame_1based": 98
+    },
+    "radial_rays": {
+      "center": [
+        426.5,
+        239.0
+      ],
+      "r0": 62.0,
+      "count": 27,
+      "width_ref_px": 2.0,
+      "note": "faint purple speed lines (excess ~3-13/255), static"
+    }
+  },
+  "structure": {
+    "main_comp": "scene-012",
+    "placeholder_layers": [
+      "PLACEHOLDER_VIDEO (swappable vertical b-roll, ref 316,8,221,462)"
+    ],
+    "layers": [
+      "RAY_01..27",
+      "PLACEHOLDER_VIDEO",
+      "CHROME_BULLET",
+      "CHROME_TL",
+      "CHROME_BL",
+      "CHROME_BR",
+      "SUB_1"
+    ]
+  },
+  "animations": [
+    {
+      "name": "subtitle-hard-cut",
+      "layer": "SUB_1",
+      "frames": "98-122",
+      "cut_frame_1based": 98,
+      "opacity": "0 until f97, 100 from f98"
+    }
+  ],
+  "assumptions": [
+    "Per the user's note this is a STATIC DESIGN scene: the centre vertical b-roll video (a drawing-process video) is replaced by a clean swappable PLACEHOLDER_VIDEO rect filled with the sampled average colour #644266.",
+    "The very faint radial speed-line background is reproduced with 27 thin stroked rays at the measured angles/lengths, brightness scaled to the measured mean excess (0.21-0.25).",
+    "Chrome captions and the subtitle are AllRoundGothic with hScale auto-solved to the measured ink boxes (subtitle Demi 2.8 px black stroke)."
+  ],
+  "qa": {
+    "rmse_by_frame": {
+      "f1": 0.3214,
+      "f61": 0.1165,
+      "f98": 0.1345,
+      "f122": 0.1345
+    },
+    "note": "f1 is high only because the reference b-roll starts on a white lineart frame (placeholder is the avg colour)."
+  },
+  "files": {
+    "ecproj": "scene-012.ecproj",
+    "builder": "scripts/build_scene_012.py",
+    "meta": "meta.json",
+    "spec": "SPEC.md",
+    "previews": [
+      "preview_f00.png",
+      "preview_f60.png",
+      "preview_f97.png",
+      "preview_f121.png"
+    ]
+  }
+}
