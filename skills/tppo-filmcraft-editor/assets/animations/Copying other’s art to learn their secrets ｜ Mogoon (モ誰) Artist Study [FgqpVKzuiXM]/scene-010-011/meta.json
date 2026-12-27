@@ -59,7 +59,8 @@
       "7": 0.94,
       "8": 0.97,
       "9": 1.0,
-      "10": 1.0
+      "10": 1.0,
+      "note": "pills/labels/chrome only; connector lines are NOT drawn until F19 (they draw on via Trim Paths over F19-F49)"
     },
     "app_scale_pct_F1_F10": "100.016 + 0.028*(F-1)  (slow zoom tail of Scene-010, measured by ECC affine)",
     "ps_ui_gaussian_blurriness": 9.0
@@ -329,79 +330,6 @@
       ]
     },
     "label_typography": "AllRoundGothic-Bold, hScale + same-colour stroke auto-solved per line to match the reference ink box and ink area (stroke 8 comp px for all lines)",
-    "connectors_quadratic_beziers_ref_px": {
-      "CONN_1": [
-        [
-          480,
-          74.5
-        ],
-        [
-          531,
-          78
-        ],
-        [
-          577,
-          108
-        ]
-      ],
-      "CONN_2": [
-        [
-          638,
-          165
-        ],
-        [
-          664,
-          190
-        ],
-        [
-          674,
-          228
-        ]
-      ],
-      "CONN_3": [
-        [
-          654,
-          281
-        ],
-        [
-          640,
-          310
-        ],
-        [
-          609,
-          336
-        ]
-      ],
-      "CONN_4": [
-        [
-          478,
-          384
-        ],
-        [
-          455,
-          391
-        ],
-        [
-          427,
-          390
-        ]
-      ],
-      "CONN_5": [
-        [
-          237,
-          375
-        ],
-        [
-          222,
-          362
-        ],
-        [
-          204,
-          346
-        ]
-      ]
-    },
-    "connector_width_ref_px": 1.25,
     "chrome_captions": {
       "CHROME_TL": [
         "Artist Study: Mogoon (モ誰)",
@@ -424,6 +352,339 @@
         3.5,
         3.5
       ]
+    },
+    "connectors": {
+      "note": "7 connector lines forming a ring pill1->2->3->4->5->6->7->1 (extracted centerlines from Scene-011 f107, ref px, draw order)",
+      "paths_ref_px": {
+        "CONN_1": [
+          [
+            487.5,
+            75.0
+          ],
+          [
+            496.7,
+            76.8
+          ],
+          [
+            506.0,
+            79.1
+          ],
+          [
+            515.6,
+            82.1
+          ],
+          [
+            524.9,
+            85.6
+          ],
+          [
+            534.3,
+            89.0
+          ],
+          [
+            543.9,
+            92.8
+          ],
+          [
+            553.3,
+            97.0
+          ],
+          [
+            562.8,
+            101.2
+          ],
+          [
+            570.0,
+            104.0
+          ]
+        ],
+        "CONN_2": [
+          [
+            641.5,
+            166.5
+          ],
+          [
+            645.8,
+            173.5
+          ],
+          [
+            650.0,
+            179.9
+          ],
+          [
+            652.8,
+            186.5
+          ],
+          [
+            655.3,
+            193.0
+          ],
+          [
+            657.9,
+            199.7
+          ],
+          [
+            659.8,
+            205.9
+          ],
+          [
+            661.5,
+            212.7
+          ],
+          [
+            661.6,
+            216.0
+          ],
+          [
+            664.5,
+            225.5
+          ]
+        ],
+        "CONN_3": [
+          [
+            649.5,
+            288.5
+          ],
+          [
+            646.9,
+            293.8
+          ],
+          [
+            645.2,
+            296.5
+          ],
+          [
+            643.5,
+            299.2
+          ],
+          [
+            640.2,
+            304.2
+          ],
+          [
+            636.5,
+            309.5
+          ],
+          [
+            632.0,
+            314.8
+          ],
+          [
+            628.0,
+            320.0
+          ],
+          [
+            623.0,
+            325.2
+          ],
+          [
+            620.2,
+            327.8
+          ],
+          [
+            612.3,
+            334.0
+          ]
+        ],
+        "CONN_4": [
+          [
+            496.5,
+            392.0
+          ],
+          [
+            488.5,
+            393.9
+          ],
+          [
+            481.0,
+            395.7
+          ],
+          [
+            473.4,
+            397.3
+          ],
+          [
+            465.6,
+            399.4
+          ],
+          [
+            458.5,
+            400.1
+          ],
+          [
+            454.5,
+            400.6
+          ],
+          [
+            446.8,
+            401.5
+          ],
+          [
+            439.5,
+            401.5
+          ],
+          [
+            435.4,
+            401.7
+          ],
+          [
+            430.5,
+            400.5
+          ]
+        ],
+        "CONN_5": [
+          [
+            232.0,
+            364.0
+          ],
+          [
+            224.4,
+            360.4
+          ],
+          [
+            217.9,
+            356.9
+          ],
+          [
+            211.0,
+            352.0
+          ],
+          [
+            204.5,
+            347.9
+          ],
+          [
+            197.8,
+            343.0
+          ],
+          [
+            191.0,
+            337.4
+          ],
+          [
+            184.4,
+            331.8
+          ],
+          [
+            177.8,
+            326.0
+          ],
+          [
+            172.5,
+            322.5
+          ]
+        ],
+        "CONN_6": [
+          [
+            139.0,
+            266.0
+          ],
+          [
+            137.7,
+            258.7
+          ],
+          [
+            137.0,
+            252.0
+          ],
+          [
+            135.5,
+            245.5
+          ],
+          [
+            135.5,
+            239.0
+          ],
+          [
+            135.5,
+            232.3
+          ],
+          [
+            135.5,
+            225.9
+          ],
+          [
+            136.3,
+            219.4
+          ],
+          [
+            137.5,
+            212.6
+          ],
+          [
+            138.2,
+            209.1
+          ],
+          [
+            139.0,
+            207.0
+          ]
+        ],
+        "CONN_7": [
+          [
+            229.5,
+            104.0
+          ],
+          [
+            237.5,
+            100.5
+          ],
+          [
+            245.5,
+            96.8
+          ],
+          [
+            254.2,
+            93.1
+          ],
+          [
+            262.5,
+            89.5
+          ],
+          [
+            270.5,
+            86.3
+          ],
+          [
+            279.0,
+            83.5
+          ],
+          [
+            287.5,
+            80.8
+          ],
+          [
+            295.3,
+            78.6
+          ],
+          [
+            296.8,
+            78.0
+          ]
+        ]
+      },
+      "stroke": {
+        "color": "#B836F5",
+        "width_ref_px": 2.05,
+        "cap": "round"
+      },
+      "arrowhead_CONN_7": {
+        "tri_ref_px": [
+          [
+            297.5,
+            73.2
+          ],
+          [
+            304.2,
+            78.4
+          ],
+          [
+            297.5,
+            82.0
+          ]
+        ],
+        "fill": "#B836F5"
+      }
     }
   },
   "structure": {
@@ -464,7 +725,10 @@
     "The diagram label typeface in the reference is a very heavy condensed grotesk; recreated with AllRoundGothic-Bold + 8 comp px same-colour stroke, auto-solved to the reference ink box and area (9390 ref purple px difference vs reference ~0.5%).",
     "The app screen never fades fully to black: a constant 4.65% ghost remains behind the diagram until the end of Scene-011 (measured in clean regions across all final frames).",
     "PS_UI (Photoshop tools/layers panels) is blurred (gaussian 9.0) to match the reference's soft, slightly out-of-focus side panels; thumbnails are generic placeholder tones.",
-    "Combined frame mapping starts one frame later than the previous revision: F1 = Scene-010 f107 (the true fade start; f106 still has no diagram pixels)."
+    "Combined frame mapping starts one frame later than the previous revision: F1 = Scene-010 f107 (the true fade start; f106 still has no diagram pixels).",
+    "The 7 connector lines (ring 1->2->3->4->5->6->7->1) are absent during the fade (F1-F18) and then draw on sequentially via Trim Paths End keyframes measured per frame from Scene-011 f16-f46; CONN_7 carries an arrowhead toward pill 1 that reveals over Scene-011 f39-f50.",
+    "Connector centrelines were extracted from the final Scene-011 frame (previously 5 approximate Beziers; now 7 exact polylines incl. the 6->7 and 7->1 lines that were missing).",
+    "AllRoundGothic has no ultra-heavy cut: diagram labels use AllRoundGothic-Bold + 8 comp px same-colour stroke auto-fitted to the reference ink box and area."
   ],
   "qa": {
     "tool": "reference-video-recreation analyze.sh + qa.sh (render 854x480 vs reference frames)",
@@ -491,6 +755,15 @@
       "LBL5": "4947 vs 5381",
       "LBL6": "3084 vs 3306",
       "LBL7": "5889 vs 5873"
+    },
+    "connector_ink_match": {
+      "C1": 0.94,
+      "C2": 0.95,
+      "C3": 0.9,
+      "C4": 0.95,
+      "C5": 0.79,
+      "C6": 0.97,
+      "C7": 0.95
     }
   },
   "files": {
@@ -509,9 +782,163 @@
       "preview_f07.png",
       "preview_f08.png",
       "preview_f09.png",
-      "preview_f39.png",
-      "preview_f74.png",
+      "preview_f21.png",
+      "preview_f25.png",
+      "preview_f29.png",
+      "preview_f33.png",
+      "preview_f37.png",
+      "preview_f41.png",
+      "preview_f45.png",
+      "preview_f55.png",
       "preview_f109.png"
     ]
-  }
+  },
+  "animations": [
+    {
+      "name": "app-fade-to-ghost",
+      "frames": "F1-F10",
+      "property": "APP_SCREEN opacity",
+      "keys": {
+        "1": 0.953,
+        "2": 0.905,
+        "3": 0.855,
+        "4": 0.776,
+        "5": 0.736,
+        "6": 0.664,
+        "7": 0.577,
+        "8": 0.482,
+        "9": 0.349,
+        "10": 0.0465
+      },
+      "after": "holds at 4.65% ghost to F110 (never fades to black)"
+    },
+    {
+      "name": "app-slow-zoom",
+      "frames": "F1-F10",
+      "property": "APP_SCREEN scale",
+      "values_pct": "100.016 + 0.028*(F-1)",
+      "after": "hold"
+    },
+    {
+      "name": "diagram-fade-in",
+      "frames": "F1-F10",
+      "property": "pills + labels + chrome captions opacity",
+      "keys": {
+        "1": 0.31,
+        "2": 0.51,
+        "3": 0.57,
+        "4": 0.82,
+        "5": 0.86,
+        "6": 0.89,
+        "7": 0.94,
+        "8": 0.97,
+        "9": 1.0,
+        "10": 1.0
+      }
+    },
+    {
+      "name": "connector-draw-on",
+      "frames": "F19-F49 (Scene-011 f16-f46)",
+      "mechanism": "Trim Paths End keyframes on 7 connector shape layers (each draws from its 'from' pill to its 'to' pill); connectors are NOT part of the F1-F10 fade (they are absent until F19)",
+      "trim_end_keys_scene011_frame": {
+        "CONN_1": {
+          "15": 0,
+          "16": 6,
+          "17": 16,
+          "18": 54,
+          "19": 75,
+          "20": 86,
+          "21": 93,
+          "22": 99,
+          "23": 100
+        },
+        "CONN_2": {
+          "18": 0,
+          "19": 4,
+          "20": 10,
+          "21": 52,
+          "22": 73,
+          "23": 86,
+          "24": 94,
+          "25": 100
+        },
+        "CONN_3": {
+          "21": 0,
+          "22": 3,
+          "23": 10,
+          "24": 51,
+          "25": 71,
+          "26": 82,
+          "27": 92,
+          "28": 98,
+          "29": 100
+        },
+        "CONN_4": {
+          "25": 0,
+          "26": 11,
+          "27": 37,
+          "28": 57,
+          "29": 83,
+          "30": 91,
+          "31": 97,
+          "32": 98,
+          "33": 99,
+          "34": 100
+        },
+        "CONN_5": {
+          "28": 0,
+          "29": 11,
+          "30": 46,
+          "31": 68,
+          "32": 79,
+          "33": 84,
+          "34": 94,
+          "35": 100
+        },
+        "CONN_6": {
+          "31": 0,
+          "32": 10,
+          "33": 53,
+          "34": 74,
+          "35": 87,
+          "36": 99,
+          "37": 100
+        },
+        "CONN_7": {
+          "33": 0,
+          "34": 2,
+          "35": 11,
+          "36": 47,
+          "37": 65,
+          "38": 77,
+          "39": 85,
+          "40": 89,
+          "41": 90.5,
+          "42": 91.5,
+          "43": 92,
+          "44": 94,
+          "45": 98,
+          "46": 100
+        }
+      },
+      "arrowhead_opacity_keys_scene011_frame": {
+        "36": 0,
+        "39": 1,
+        "40": 21,
+        "41": 39,
+        "42": 40,
+        "43": 41,
+        "44": 60,
+        "45": 77,
+        "46": 85,
+        "47": 90,
+        "50": 100
+      }
+    },
+    {
+      "name": "static-hold",
+      "frames": "F50-F110",
+      "note": "diagram fully drawn + 4.65% app ghost"
+    }
+  ]
 }

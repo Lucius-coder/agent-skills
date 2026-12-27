@@ -28,7 +28,7 @@ if (!main) { writeLn("ERR no main comp"); } else {
     for (var k2 in AS) { sc.setValueAtTime(T(parseInt(k2)), [AS[k2], AS[k2], 100]); }
   } else { writeLn("ERR missing APP_SCREEN"); }
   // diagram overlay fade in
-  var DIAG = ["PILL_1", "PILL_2", "PILL_3", "PILL_4", "PILL_5", "PILL_6", "PILL_7", "LBL_1", "LBL_2", "LBL_3", "LBL_4", "LBL_5A", "LBL_5B", "LBL_6", "LBL_7A", "LBL_7B", "CONN_1", "CONN_2", "CONN_3", "CONN_4", "CONN_5", "CHROME_BULLET", "CHROME_TL", "CHROME_BL", "CHROME_BR"];
+  var DIAG = ["PILL_1", "PILL_2", "PILL_3", "PILL_4", "PILL_5", "PILL_6", "PILL_7", "LBL_1", "LBL_2", "LBL_3", "LBL_4", "LBL_5A", "LBL_5B", "LBL_6", "LBL_7A", "LBL_7B", "CHROME_BULLET", "CHROME_TL", "CHROME_BL", "CHROME_BR"];
   var DO = {"1": 0.31, "2": 0.51, "3": 0.57, "4": 0.82, "5": 0.86, "6": 0.89, "7": 0.94, "8": 0.97, "9": 1.0, "10": 1.0};
   for (var d = 0; d < DIAG.length; d++) {
     var l = main.layer(DIAG[d]);

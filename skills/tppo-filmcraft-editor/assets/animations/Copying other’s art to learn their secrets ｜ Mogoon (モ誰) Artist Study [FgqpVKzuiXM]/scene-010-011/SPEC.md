@@ -45,21 +45,39 @@ Native editable shapes + text, no baked imagery:
 - Chrome captions (AllRoundGothic-Medium, #8A20C8): "Artist Study: Mogoon (モ誰)" + 3.5 px bullet, bottom-left
   "Illustration Copy Practice", bottom-right "Mogoon's Workshop".
 
+## Connector line animation (draw-on)
+The 7 connector lines forming the ring pill 1->2->3->4->5->6->7->1 are **not** part of the F1-F10 fade:
+they are absent until combined F19 (Scene-011 f16) and then draw on sequentially through F49
+(Scene-011 f46) via **Trim Paths End** keyframes on 7 shape layers (each from its "from" pill
+toward its "to" pill). CONN_7 ends with a small arrowhead toward pill 1 that reveals over
+Scene-011 f39-f50 (arrow opacity keys). Measured region-integral progress per frame (Scene-011 frame -> %) is
+in meta.json `animations[connector-draw-on]` and in the builder's CONN_TRIM_KEYS / CONN_ARROW_KEYS.
+
 ## Beat map
 | frames | element | property | from -> to | ease |
 |---|---|---|---|---|
 | F1-F10 | APP_SCREEN | opacity | 0.953 -> ... -> 0.0465 (per-frame measured) | measured keys |
 | F1-F10 | APP_SCREEN | scale | 100.016% -> 100.268% | linear (+0.028%/f) |
-| F1-F10 | all 23 diagram layers | opacity | 0.31, 0.51, 0.57, 0.82, 0.86, 0.89, 0.94, 0.97, 1.0, 1.0 | measured keys |
-| F10-F110 | everything | — | static hold (diagram 100%, app ghost 4.65%) | — |
+| F1-F10 | pills + labels + chrome (20 layers) | opacity | 0.31, 0.51, 0.57, 0.82, 0.86, 0.89, 0.94, 0.97, 1.0, 1.0 | measured keys |
+| F19-F26 | CONN_1 | Trim End | 0 -> 6 -> 16 -> 54 -> 75 -> 86 -> 93 -> 99 -> 100 % | measured keys |
+| F22-F28 | CONN_2 | Trim End | 0 -> 4 -> 10 -> 52 -> 73 -> 86 -> 94 -> 100 % | measured keys |
+| F25-F32 | CONN_3 | Trim End | 0 -> 3 -> 10 -> 51 -> 71 -> 82 -> 92 -> 98 -> 100 % | measured keys |
+| F29-F36 | CONN_4 | Trim End | 0 -> 11 -> 37 -> 57 -> 83 -> 91 -> 97 -> 98 -> 99 -> 100 % | measured keys |
+| F32-F38 | CONN_5 | Trim End | 0 -> 11 -> 46 -> 68 -> 79 -> 84 -> 94 -> 100 % | measured keys |
+| F35-F40 | CONN_6 | Trim End | 0 -> 10 -> 53 -> 74 -> 87 -> 99 -> 100 % | measured keys |
+| F37-F49 | CONN_7 | Trim End | 0 -> 2 -> 11 -> 47 -> 65 -> 77 -> 85 -> 89 -> 90.5 -> 91.5 -> 92 -> 94 -> 98 -> 100 % | measured keys |
+| F42-F53 | CONN_7_ARROW | opacity | 0 -> 1 -> 21 -> 39 -> 40 -> 41 -> 60 -> 77 -> 85 -> 90 -> 100 % | measured keys |
+| F50-F110 | everything | — | static hold (diagram 100%, app ghost 4.65%) | — |
 
 ## QA (qa.sh: render 854x480 vs reference frames, RGB RMSE)
 F1 0.1367 · F2 0.1332 · F3 0.1270 · F4 0.1257 · F5 0.1213 · F6 0.1173 · F7 0.1124 · F8 0.1091 ·
-F9 0.1073 · F10 0.1124 · F40 0.1145 · F110 0.1148.
-Text ink boxes vs reference: within 1-2 px on every line. Label ink area within ~0-8% per label.
+F9 0.1073 · F10 0.1124 · F40 0.1145 · F110 0.1148 (fade frames); connector draw-on frames F22-F110
+0.1115-0.1129. Connector ink: 0.90-0.97 of reference region-integral; label ink areas within 0-8%;
+text ink boxes within 1-2 px.
 
 ## EffectCraft structure
-- Main comp `scene-010-011`: diagram layers (bottom) + `APP_SCREEN` (top).
-- `APP_SCREEN` contains `PS_UI` (nested, blurred) and all app UI layers.
-- Rebuild: `python3 scripts/build_scene_010_011.py` (auto-calibrates every text layer via a scratch render;
-  requires opencv-python + numpy).
+- Main comp `scene-010-011`: diagram fade layers (pills, labels, chrome) + 7 connector shape layers
+  (`CONN_1..7`, stroke #B836F5 2.05 ref px, Trim Paths) + `CONN_7_ARROW` (filled triangle) + `APP_SCREEN` (top).
+- `APP_SCREEN` contains `PS_UI` (nested, gaussian blur 9.0) and all app UI layers.
+- Rebuild: `python3 scripts/build_scene_010_011.py` (auto-calibrates every text layer + label stroke via a
+  scratch render; requires opencv-python + numpy).

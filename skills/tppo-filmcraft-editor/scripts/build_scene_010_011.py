@@ -42,7 +42,7 @@ BLACK = "#000000"
 PURPLE = "#B400FC"       # diagram label fill (measured 181,5,253)
 PILL_STROKE = "#5B2871"  # pill outlines (dim; measured peak ~68,30,85 at 1.2 ref px)
 PILL_STROKE_W = 1.2      # ref px
-CONN_COLOR = "#8C28BE"   # connectors (measured peak ~140,40,190)
+CONN_COLOR = "#B836F5"   # connectors (matches reference ink: peak ~170,48,227 after AA)
 CHROME = "#8A20C8"       # small chrome captions
 
 # app screen palette (sampled from Scene-010 f106)
@@ -97,14 +97,34 @@ CHROME_TEXTS = [
     ("CHROME_BR", "Mogoon's Workshop", "AllRoundGothic-Medium", 19.1, 81.0, 1707.9, 1021.6),
 ]
 CHROME_BULLET = (28.0, 27.0, 3.5, 3.5)
-CONNECTORS = [
-    ("CONN_1", (480.0, 74.5), (531.0, 78.0), (577.0, 108.0)),
-    ("CONN_2", (638.0, 165.0), (664.0, 190.0), (674.0, 228.0)),
-    ("CONN_3", (654.0, 281.0), (640.0, 310.0), (609.0, 336.0)),
-    ("CONN_4", (478.0, 384.0), (455.0, 391.0), (427.0, 390.0)),
-    ("CONN_5", (237.0, 375.0), (222.0, 362.0), (204.0, 346.0)),
+# 7 connector lines of the ring (extracted centerlines from Scene-011 f107, draw order = "from" pill -> "to" pill)
+CONNECTOR_PATHS = [
+    ("CONN_1", [[487.5, 75.0], [492.0, 75.7], [496.7, 76.8], [501.3, 77.9], [506.0, 79.1], [510.7, 80.4], [515.6, 82.1], [520.3, 83.8], [524.9, 85.6], [529.7, 87.3], [534.3, 89.0], [539.1, 90.8], [543.9, 92.8], [548.6, 94.9], [553.3, 97.0], [558.2, 99.0], [562.8, 101.2], [567.4, 103.0], [570.0, 104.0]]),
+    ("CONN_2", [[641.5, 166.5], [643.8, 170.0], [645.8, 173.5], [647.9, 176.7], [650.0, 179.9], [651.5, 183.2], [652.8, 186.5], [653.9, 189.7], [655.3, 193.0], [656.8, 196.3], [657.9, 199.7], [659.1, 202.9], [659.8, 205.9], [660.9, 209.2], [661.5, 212.7], [661.6, 216.0], [662.3, 219.4], [664.5, 225.5]]),
+    ("CONN_3", [[649.5, 288.5], [648.5, 291.2], [646.9, 293.8], [645.2, 296.5], [643.5, 299.2], [642.0, 301.8], [640.2, 304.2], [638.7, 306.8], [636.5, 309.5], [633.9, 312.2], [632.0, 314.8], [630.2, 317.3], [628.0, 320.0], [625.5, 322.5], [623.0, 325.2], [620.2, 327.8], [615.8, 331.3], [612.3, 334.0]]),
+    ("CONN_4", [[496.5, 392.0], [492.3, 393.0], [488.5, 393.9], [484.5, 395.1], [481.0, 395.7], [477.4, 396.5], [473.4, 397.3], [469.4, 398.2], [465.6, 399.4], [462.0, 400.2], [458.5, 400.1], [454.5, 400.6], [450.5, 401.4], [446.8, 401.5], [443.4, 401.5], [439.5, 401.5], [435.4, 401.7], [430.5, 400.5]]),
+    ("CONN_5", [[232.0, 364.0], [227.8, 362.2], [224.4, 360.4], [221.3, 358.8], [217.9, 356.9], [214.5, 354.4], [211.0, 352.0], [207.8, 349.9], [204.5, 347.9], [201.0, 345.5], [197.8, 343.0], [194.5, 340.4], [191.0, 337.4], [187.6, 334.5], [184.4, 331.8], [181.2, 329.1], [177.8, 326.0], [174.4, 323.5], [172.5, 322.5]]),
+    ("CONN_6", [[139.0, 266.0], [138.8, 262.1], [137.7, 258.7], [137.5, 255.3], [137.0, 252.0], [136.0, 248.7], [135.5, 245.5], [135.5, 242.3], [135.5, 239.0], [135.5, 235.7], [135.5, 232.3], [135.5, 229.1], [135.5, 225.9], [135.7, 222.7], [136.3, 219.4], [137.2, 215.9], [137.5, 212.6], [138.2, 209.1], [139.0, 207.0]]),
+    ("CONN_7", [[229.5, 104.0], [233.5, 102.4], [237.5, 100.5], [241.5, 98.6], [245.5, 96.8], [249.9, 95.0], [254.2, 93.1], [258.4, 91.0], [262.5, 89.5], [266.5, 88.0], [270.5, 86.3], [274.7, 85.0], [279.0, 83.5], [283.4, 82.2], [287.5, 80.8], [291.6, 79.7], [295.3, 78.6], [296.8, 78.0]]),
 ]
-CONN_W_REF = 1.25
+CONN_W_REF = 2.05
+CONN_ARROW = [(297.5, 73.2), (304.2, 78.4), (297.5, 82.0)]  # triangle at the end of CONN_7
+
+# Connector draw-on animation (measured from Scene-011 frames, region-integral ink progress).
+# Keys are Scene-011 1-based frame -> trim-end percent; the builders convert to combined frames F = f + 3.
+CONN_TRIM_KEYS = {
+    "CONN_1": {15: 0.0, 16: 6, 17: 16, 18: 54, 19: 75, 20: 86, 21: 93, 22: 99, 23: 100},
+    "CONN_2": {18: 0.0, 19: 4, 20: 10, 21: 52, 22: 73, 23: 86, 24: 94, 25: 100},
+    "CONN_3": {21: 0.0, 22: 3, 23: 10, 24: 51, 25: 71, 26: 82, 27: 92, 28: 98, 29: 100},
+    "CONN_4": {25: 0.0, 26: 11, 27: 37, 28: 57, 29: 83, 30: 91, 31: 97, 32: 98, 33: 99, 34: 100},
+    "CONN_5": {28: 0.0, 29: 11, 30: 46, 31: 68, 32: 79, 33: 84, 34: 94, 35: 100},
+    "CONN_6": {31: 0.0, 32: 10, 33: 53, 34: 74, 35: 87, 36: 99, 37: 100},
+    "CONN_7": {33: 0.0, 34: 2, 35: 11, 36: 47, 37: 65, 38: 77, 39: 85, 40: 89, 41: 90.5, 42: 91.5,
+               43: 92, 44: 94, 45: 98, 46: 100},
+}
+# arrowhead opacity reveal (Scene-011 frames -> opacity percent)
+CONN_ARROW_KEYS = {36: 0, 39: 1, 40: 21, 41: 39, 42: 40, 43: 41, 44: 60, 45: 77, 46: 85, 47: 90,
+                   50: 100}
 
 # ------------------------------------------------------------------ app screen layout (ref px)
 
@@ -594,11 +614,35 @@ def build():
              "strokeWidth": s["strokeWidth"], "strokeOverFill": False, "lineJoin": "round"}
         cmds.append(("layer.newText", p))
         diag_names.append(s["name"])
-    for name, p0, ctrl, p2 in CONNECTORS:
-        cmds.append(("layer.newSolid", {"name": name, "color": CONN_COLOR, "width": W, "height": H}))
-        cmds.append(("mask.new", {"layer": name, "vertices": bezier_polygon(p0, ctrl, p2, CONN_W_REF),
-                                  "closed": True, "mode": "add"}))
-        diag_names.append(name)
+    # connector lines: shape paths with Trim Paths (draw-on), NOT part of the fade group
+    conn_names = []
+    for cname, pts_ref in CONNECTOR_PATHS:
+        P = [[cx(x), cy(y)] for x, y in pts_ref]
+        n = len(P)
+        ins = [[0.0, 0.0] for _ in range(n)]
+        outs = [[0.0, 0.0] for _ in range(n)]
+        for i in range(n):
+            if i == 0:
+                outs[i] = [round((P[1][0] - P[0][0]) / 3.0, 2), round((P[1][1] - P[0][1]) / 3.0, 2)]
+            elif i == n - 1:
+                ins[i] = [round((P[n - 2][0] - P[n - 1][0]) / 3.0, 2), round((P[n - 2][1] - P[n - 1][1]) / 3.0, 2)]
+            else:
+                v = [round((P[i + 1][0] - P[i - 1][0]) / 6.0, 2), round((P[i + 1][1] - P[i - 1][1]) / 6.0, 2)]
+                outs[i] = v
+                ins[i] = [-v[0], -v[1]]
+        cmds.append(("layer.newShape", {"kind": "none", "name": cname}))
+        cmds.append(("shape.newPath", {
+            "layer": cname, "vertices": P, "inTangents": ins, "outTangents": outs, "closed": False,
+            "space": "comp", "fill": False, "stroke": CONN_COLOR,
+            "strokeWidth": round(CONN_W_REF * SX, 2)}))
+        cmds.append(("layer.addShapeItem", {"layer": cname, "kind": "trim"}))
+        cmds.append(("prop.set", {"layer": cname, "path": "contents/group/contents/stroke/cap", "value": 1}))
+        cmds.append(("prop.set", {"layer": cname, "path": "contents/group/contents/stroke/join", "value": 1}))
+        conn_names.append(cname)
+    cmds.append(("layer.newShape", {"kind": "none", "name": "CONN_7_ARROW"}))
+    cmds.append(("shape.newPath", {
+        "layer": "CONN_7_ARROW", "vertices": poly_ref(CONN_ARROW), "closed": True, "space": "comp",
+        "fill": CONN_COLOR, "stroke": False}))
     bx, by, bw, bh = CHROME_BULLET
     cmds.append(("layer.newShape", {"kind": "rect", "name": "CHROME_BULLET", "size": [cx(bw), cy(bh)],
                                     "position": [cx(bx + bw / 2.0), cy(by + bh / 2.0)], "fill": CHROME}))
@@ -607,8 +651,25 @@ def build():
         cmds.append(("layer.newText", {"text": text, "name": name, "position": [px, py], "font": font,
                                        "size": size, "fill": CHROME, "justify": "left", "hScale": hs}))
         diag_names.append(name)
-    print("adding diagram layers:", len(diag_names))
+    print("adding diagram layers:", len(diag_names), "(+ %d connectors + arrow)" % len(conn_names))
     run_cmds_file(ecproj, cmds)
+
+    # connector draw-on keyframes (Trim Paths End) + arrowhead opacity reveal
+    key_cmds = []
+    for name, keys in CONN_TRIM_KEYS.items():
+        key_cmds.append(("prop.addKey", {"layer": name, "path": "contents/trim/end", "time": 0.0,
+                                         "timeBase": "comp", "value": 0}))
+        for f, pct in sorted(keys.items()):
+            F = f + 3  # combined frame: F4 = Scene-011 f1
+            key_cmds.append(("prop.addKey", {"layer": name, "path": "contents/trim/end",
+                                             "time": round((F - 1) / float(FPS), 5),
+                                             "timeBase": "comp", "value": pct}))
+    for f, pct in sorted(CONN_ARROW_KEYS.items()):
+        F = f + 3
+        key_cmds.append(("prop.addKey", {"layer": "CONN_7_ARROW", "path": "transform/opacity",
+                                         "time": round((F - 1) / float(FPS), 5),
+                                         "timeBase": "comp", "value": pct}))
+    run_cmds_file(ecproj, key_cmds)
 
     ec(["exec", "layer.addItem", "--params",
         json.dumps({"item": "APP_SCREEN", "index": 1, "position": [W / 2.0, H / 2.0]})],
