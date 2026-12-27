@@ -1,0 +1,217 @@
+{
+  "scene": "Scene-015",
+  "source_clip": "...-Scene-015.mp4",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "duration_s": 4.041666666666667,
+  "frames": 97,
+  "tooling": {
+    "analysis": "reference-video-recreation analyze.sh + OpenCV (ECC affine for the page zoom/tilt)",
+    "animation": "effectcraft-cli (.ecproj native; scripts/build_scene_015.py reproducible, auto-calibrated text)"
+  },
+  "colors": {
+    "page_bg": "#FFFFFF",
+    "text": "#18191C",
+    "grey": "#9499A0",
+    "dark_grey": "#61666D",
+    "bilibili_blue": "#00AEEC",
+    "pink": "#FB7299",
+    "link_text": "#D072D8",
+    "placeholders_avg": {
+      "video": "#CACACA",
+      "ad_thumb": "#E3D9D7",
+      "rec_1": "#B8BABA",
+      "game_icon": "#B1B3B0",
+      "rec_2": "#C2C1BC",
+      "rec_3": "#C4B0A6",
+      "rec_4": "#B6B8BE"
+    }
+  },
+  "structure": {
+    "main_comp": "scene-015",
+    "nested_comps": [
+      "PAGE (the whole bilibili page design, 1920x1080, white)"
+    ],
+    "placeholder_layers": [
+      "PLACEHOLDER_VIDEO (64,88,522,292)",
+      "AVATAR_BG",
+      "PLACEHOLDER_AD_THUMB",
+      "PLACEHOLDER_GAME_ICON",
+      "PLACEHOLDER_REC_1..4"
+    ]
+  },
+  "animations": [
+    {
+      "name": "page-slow-zoom-tilt",
+      "layer": "PAGE",
+      "frames": "1-97",
+      "mechanism": "transform Scale (non-uniform x/y), Rotate Z and Position keyed every 6 frames from the measured ECC affine",
+      "keys": [
+        {
+          "f": 1,
+          "sx": 1.0,
+          "sy": 1.0,
+          "rot": 0.0,
+          "ox": 0.0,
+          "oy": 0.0
+        },
+        {
+          "f": 7,
+          "sx": 1.00113,
+          "sy": 1.00048,
+          "rot": 0.0053,
+          "ox": 0.01,
+          "oy": -0.05
+        },
+        {
+          "f": 13,
+          "sx": 1.00325,
+          "sy": 1.0016,
+          "rot": 0.0286,
+          "ox": -0.18,
+          "oy": -0.25
+        },
+        {
+          "f": 19,
+          "sx": 1.00471,
+          "sy": 1.00195,
+          "rot": 0.0311,
+          "ox": -0.2,
+          "oy": -0.25
+        },
+        {
+          "f": 25,
+          "sx": 1.00613,
+          "sy": 1.00247,
+          "rot": 0.0362,
+          "ox": -0.21,
+          "oy": -0.3
+        },
+        {
+          "f": 31,
+          "sx": 1.00741,
+          "sy": 1.00309,
+          "rot": 0.0421,
+          "ox": -0.19,
+          "oy": -0.36
+        },
+        {
+          "f": 37,
+          "sx": 1.00884,
+          "sy": 1.00367,
+          "rot": 0.0497,
+          "ox": -0.22,
+          "oy": -0.43
+        },
+        {
+          "f": 43,
+          "sx": 1.01003,
+          "sy": 1.00454,
+          "rot": 0.0636,
+          "ox": -0.2,
+          "oy": -0.54
+        },
+        {
+          "f": 49,
+          "sx": 1.0114,
+          "sy": 1.00485,
+          "rot": 0.0664,
+          "ox": -0.2,
+          "oy": -0.56
+        },
+        {
+          "f": 55,
+          "sx": 1.01244,
+          "sy": 1.00572,
+          "rot": 0.0786,
+          "ox": -0.13,
+          "oy": -0.68
+        },
+        {
+          "f": 61,
+          "sx": 1.01404,
+          "sy": 1.0061,
+          "rot": 0.0832,
+          "ox": -0.2,
+          "oy": -0.72
+        },
+        {
+          "f": 67,
+          "sx": 1.01455,
+          "sy": 1.00608,
+          "rot": 0.0731,
+          "ox": -0.01,
+          "oy": -0.69
+        },
+        {
+          "f": 73,
+          "sx": 1.01587,
+          "sy": 1.00655,
+          "rot": 0.0815,
+          "ox": -0.04,
+          "oy": -0.76
+        },
+        {
+          "f": 79,
+          "sx": 1.01716,
+          "sy": 1.00698,
+          "rot": 0.0872,
+          "ox": -0.02,
+          "oy": -0.82
+        },
+        {
+          "f": 85,
+          "sx": 1.0185,
+          "sy": 1.0076,
+          "rot": 0.0985,
+          "ox": -0.01,
+          "oy": -0.91
+        },
+        {
+          "f": 91,
+          "sx": 1.01979,
+          "sy": 1.008,
+          "rot": 0.1051,
+          "ox": -0.03,
+          "oy": -0.97
+        },
+        {
+          "f": 97,
+          "sx": 1.02105,
+          "sy": 1.00856,
+          "rot": 0.1153,
+          "ox": -0.04,
+          "oy": -1.09
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "Per the user's note this is a DESIGN scene: the bilibili page is rebuilt natively (shapes + AllRoundGothic text auto-fitted to measured ink boxes) and the b-roll video screen recording is a swappable PLACEHOLDER_VIDEO rect filled with the sampled average colour.",
+    "Thumbnails/avatars are clean rounded placeholder rects filled with each region's sampled average colour.",
+    "The page carries a very subtle slow zoom/tilt (ECC affine: sx 1.000->1.021, sy 1.000->1.009, rot +0.115 deg, drift (-0.04,-1.09) px) — reproduced with PAGE Scale/Rotate/Position keys every 6 frames.",
+    "Tiny micro-labels (nav counts, icons, danmaku glyphs) are approximated; 'Link in description' uses AllRoundGothic-DemiOblique condensed to the measured 67x13 px ink box."
+  ],
+  "qa": {
+    "rmse_by_frame": {
+      "f1": 0.25,
+      "f49": 0.297,
+      "f97": 0.276
+    },
+    "note": "residual is dominated by the placeholder video vs the reference b-roll content."
+  },
+  "files": {
+    "ecproj": "scene-015.ecproj",
+    "builder": "scripts/build_scene_015.py",
+    "meta": "meta.json",
+    "spec": "SPEC.md",
+    "previews": [
+      "preview_f00.png",
+      "preview_f48.png",
+      "preview_f96.png"
+    ]
+  }
+}
